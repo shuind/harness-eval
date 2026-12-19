@@ -1,0 +1,695 @@
+{
+  "evaluated_at": "2026-12-17T14:00:35+0800",
+  "repeats": 3,
+  "elapsed_s": 451.98,
+  "avg_reference_ms": 3906.76,
+  "max_reference_spread_pct": 2.7,
+  "standings": [
+    {
+      "id": "freehand",
+      "label": "DSH Freehand 0.3.9",
+      "h2h_score": 39.5,
+      "geo_sub_ms": 1415.03,
+      "geo_speedup": 2.761,
+      "locked_raw_score": 42.3
+    },
+    {
+      "id": "standard",
+      "label": "DSH Standard 0.2.2-rc.5",
+      "h2h_score": 31.0,
+      "geo_sub_ms": 1865.92,
+      "geo_speedup": 2.094,
+      "locked_raw_score": 33.5
+    },
+    {
+      "id": "hybrid",
+      "label": "DSH Hybrid 0.3.9",
+      "h2h_score": 27.0,
+      "geo_sub_ms": 2183.49,
+      "geo_speedup": 1.789,
+      "locked_raw_score": 29.3
+    },
+    {
+      "id": "claude_code",
+      "label": "Claude Code 2.1.318",
+      "h2h_score": 19.8,
+      "geo_sub_ms": 2930.43,
+      "geo_speedup": 1.333,
+      "locked_raw_score": 22.0
+    },
+    {
+      "id": "minimal",
+      "label": "DSH Minimal 0.2.2-rc.5",
+      "h2h_score": 19.0,
+      "geo_sub_ms": 3042.05,
+      "geo_speedup": 1.284,
+      "locked_raw_score": 21.1
+    }
+  ],
+  "pairwise_wins": {
+    "freehand": {
+      "standard": 7,
+      "hybrid": 6,
+      "claude_code": 9,
+      "minimal": 9
+    },
+    "standard": {
+      "freehand": 2,
+      "hybrid": 6,
+      "claude_code": 9,
+      "minimal": 9
+    },
+    "hybrid": {
+      "freehand": 3,
+      "standard": 3,
+      "claude_code": 9,
+      "minimal": 9
+    },
+    "claude_code": {
+      "freehand": 0,
+      "standard": 0,
+      "hybrid": 0,
+      "minimal": 7
+    },
+    "minimal": {
+      "freehand": 0,
+      "standard": 0,
+      "hybrid": 0,
+      "claude_code": 2
+    }
+  },
+  "per_input": [
+    {
+      "case": "input_01",
+      "family": "深链",
+      "reference_median_ms": 3684.517,
+      "reference_runs_ms": [
+        3684.517,
+        3634.598,
+        3698.285
+      ],
+      "reference_spread_pct": 1.75,
+      "contestants": {
+        "freehand": {
+          "median_ms": 1094.402,
+          "runs_ms": [
+            1094.402,
+            1028.477,
+            1095.363
+          ],
+          "speedup": 3.367,
+          "points": 42.0,
+          "locked_raw_points": 46.4
+        },
+        "standard": {
+          "median_ms": 1656.799,
+          "runs_ms": [
+            1699.407,
+            1656.799,
+            1557.977
+          ],
+          "speedup": 2.224,
+          "points": 30.1,
+          "locked_raw_points": 34.4
+        },
+        "hybrid": {
+          "median_ms": 2351.741,
+          "runs_ms": [
+            2264.624,
+            2434.385,
+            2351.741
+          ],
+          "speedup": 1.567,
+          "points": 21.7,
+          "locked_raw_points": 25.0
+        },
+        "claude_code": {
+          "median_ms": 2815.146,
+          "runs_ms": [
+            2891.688,
+            2815.146,
+            2795.61
+          ],
+          "speedup": 1.309,
+          "points": 17.8,
+          "locked_raw_points": 21.1
+        },
+        "minimal": {
+          "median_ms": 3116.916,
+          "runs_ms": [
+            3116.916,
+            3012.148,
+            3118.12
+          ],
+          "speedup": 1.182,
+          "points": 15.6,
+          "locked_raw_points": 18.9
+        }
+      }
+    },
+    {
+      "case": "input_02",
+      "family": "深链",
+      "reference_median_ms": 3669.337,
+      "reference_runs_ms": [
+        3669.337,
+        3689.031,
+        3666.957
+      ],
+      "reference_spread_pct": 0.6,
+      "contestants": {
+        "freehand": {
+          "median_ms": 699.246,
+          "runs_ms": [
+            697.677,
+            699.246,
+            789.547
+          ],
+          "speedup": 5.248,
+          "points": 57.0,
+          "locked_raw_points": 61.4
+        },
+        "standard": {
+          "median_ms": 1264.026,
+          "runs_ms": [
+            1094.795,
+            1277.969,
+            1264.026
+          ],
+          "speedup": 2.903,
+          "points": 37.7,
+          "locked_raw_points": 41.1
+        },
+        "hybrid": {
+          "median_ms": 2383.601,
+          "runs_ms": [
+            2383.601,
+            2422.013,
+            2365.752
+          ],
+          "speedup": 1.539,
+          "points": 21.3,
+          "locked_raw_points": 23.9
+        },
+        "claude_code": {
+          "median_ms": 2839.442,
+          "runs_ms": [
+            2815.113,
+            2839.442,
+            2891.675
+          ],
+          "speedup": 1.292,
+          "points": 17.5,
+          "locked_raw_points": 20.1
+        },
+        "minimal": {
+          "median_ms": 3074.665,
+          "runs_ms": [
+            2939.81,
+            3074.665,
+            3203.967
+          ],
+          "speedup": 1.193,
+          "points": 15.8,
+          "locked_raw_points": 18.4
+        }
+      }
+    },
+    {
+      "case": "input_03",
+      "family": "深链",
+      "reference_median_ms": 3611.415,
+      "reference_runs_ms": [
+        3605.093,
+        3611.415,
+        3687.986
+      ],
+      "reference_spread_pct": 2.3,
+      "contestants": {
+        "freehand": {
+          "median_ms": 2017.844,
+          "runs_ms": [
+            2017.844,
+            1961.275,
+            2857.128
+          ],
+          "speedup": 1.79,
+          "points": 24.6,
+          "locked_raw_points": 27.4
+        },
+        "standard": {
+          "median_ms": 2085.215,
+          "runs_ms": [
+            1995.693,
+            2119.095,
+            2085.215
+          ],
+          "speedup": 1.732,
+          "points": 23.9,
+          "locked_raw_points": 26.6
+        },
+        "hybrid": {
+          "median_ms": 2321.848,
+          "runs_ms": [
+            2321.848,
+            2224.912,
+            2450.15
+          ],
+          "speedup": 1.555,
+          "points": 21.6,
+          "locked_raw_points": 24.3
+        },
+        "claude_code": {
+          "median_ms": 2816.752,
+          "runs_ms": [
+            2816.315,
+            2816.752,
+            2877.426
+          ],
+          "speedup": 1.282,
+          "points": 17.4,
+          "locked_raw_points": 20.1
+        },
+        "minimal": {
+          "median_ms": 3204.229,
+          "runs_ms": [
+            3212.91,
+            3094.938,
+            3204.229
+          ],
+          "speedup": 1.127,
+          "points": 14.6,
+          "locked_raw_points": 17.3
+        }
+      }
+    },
+    {
+      "case": "input_04",
+      "family": "阵列乘法器",
+      "reference_median_ms": 4062.921,
+      "reference_runs_ms": [
+        4096.481,
+        4062.921,
+        4043.635
+      ],
+      "reference_spread_pct": 1.31,
+      "contestants": {
+        "freehand": {
+          "median_ms": 864.916,
+          "runs_ms": [
+            691.196,
+            960.45,
+            864.916
+          ],
+          "speedup": 4.697,
+          "points": 52.9,
+          "locked_raw_points": 56.3
+        },
+        "standard": {
+          "median_ms": 1537.51,
+          "runs_ms": [
+            1681.1,
+            1495.829,
+            1537.51
+          ],
+          "speedup": 2.643,
+          "points": 35.0,
+          "locked_raw_points": 37.6
+        },
+        "hybrid": {
+          "median_ms": 1869.093,
+          "runs_ms": [
+            1869.093,
+            1845.702,
+            1916.4
+          ],
+          "speedup": 2.174,
+          "points": 29.4,
+          "locked_raw_points": 32.0
+        },
+        "claude_code": {
+          "median_ms": 2919.335,
+          "runs_ms": [
+            2919.335,
+            2863.127,
+            2986.157
+          ],
+          "speedup": 1.392,
+          "points": 19.2,
+          "locked_raw_points": 21.1
+        },
+        "minimal": {
+          "median_ms": 3004.798,
+          "runs_ms": [
+            3004.798,
+            3016.773,
+            2993.726
+          ],
+          "speedup": 1.352,
+          "points": 18.5,
+          "locked_raw_points": 20.5
+        }
+      }
+    },
+    {
+      "case": "input_05",
+      "family": "阵列乘法器",
+      "reference_median_ms": 4411.935,
+      "reference_runs_ms": [
+        4411.935,
+        4482.173,
+        4364.402
+      ],
+      "reference_spread_pct": 2.7,
+      "contestants": {
+        "freehand": {
+          "median_ms": 1181.956,
+          "runs_ms": [
+            1181.956,
+            852.254,
+            1215.355
+          ],
+          "speedup": 3.733,
+          "points": 45.0,
+          "locked_raw_points": 45.8
+        },
+        "standard": {
+          "median_ms": 1628.104,
+          "runs_ms": [
+            1628.104,
+            1700.649,
+            1619.579
+          ],
+          "speedup": 2.71,
+          "points": 35.8,
+          "locked_raw_points": 36.5
+        },
+        "hybrid": {
+          "median_ms": 1853.185,
+          "runs_ms": [
+            1675.32,
+            1853.185,
+            1942.094
+          ],
+          "speedup": 2.381,
+          "points": 32.0,
+          "locked_raw_points": 32.8
+        },
+        "claude_code": {
+          "median_ms": 3631.78,
+          "runs_ms": [
+            3597.453,
+            3631.78,
+            3652.741
+          ],
+          "speedup": 1.215,
+          "points": 16.2,
+          "locked_raw_points": 16.8
+        },
+        "minimal": {
+          "median_ms": 3161.064,
+          "runs_ms": [
+            3161.064,
+            3111.677,
+            3193.896
+          ],
+          "speedup": 1.396,
+          "points": 19.2,
+          "locked_raw_points": 19.8
+        }
+      }
+    },
+    {
+      "case": "input_06",
+      "family": "阵列乘法器",
+      "reference_median_ms": 4314.165,
+      "reference_runs_ms": [
+        4250.28,
+        4317.697,
+        4314.165
+      ],
+      "reference_spread_pct": 1.59,
+      "contestants": {
+        "freehand": {
+          "median_ms": 909.841,
+          "runs_ms": [
+            1130.674,
+            909.841,
+            872.726
+          ],
+          "speedup": 4.742,
+          "points": 53.3,
+          "locked_raw_points": 55.0
+        },
+        "standard": {
+          "median_ms": 1591.962,
+          "runs_ms": [
+            1496.045,
+            1591.962,
+            1799.306
+          ],
+          "speedup": 2.71,
+          "points": 35.8,
+          "locked_raw_points": 37.1
+        },
+        "hybrid": {
+          "median_ms": 1939.999,
+          "runs_ms": [
+            1851.526,
+            1939.999,
+            1978.165
+          ],
+          "speedup": 2.224,
+          "points": 30.1,
+          "locked_raw_points": 31.4
+        },
+        "claude_code": {
+          "median_ms": 2804.865,
+          "runs_ms": [
+            2790.682,
+            2804.865,
+            2808.632
+          ],
+          "speedup": 1.538,
+          "points": 21.3,
+          "locked_raw_points": 22.3
+        },
+        "minimal": {
+          "median_ms": 3003.39,
+          "runs_ms": [
+            3010.784,
+            3003.39,
+            2970.914
+          ],
+          "speedup": 1.436,
+          "points": 19.8,
+          "locked_raw_points": 20.8
+        }
+      }
+    },
+    {
+      "case": "input_07",
+      "family": "寄存器堆",
+      "reference_median_ms": 3801.297,
+      "reference_runs_ms": [
+        3801.297,
+        3775.597,
+        3840.728
+      ],
+      "reference_spread_pct": 1.73,
+      "contestants": {
+        "freehand": {
+          "median_ms": 2518.129,
+          "runs_ms": [
+            2602.272,
+            2481.403,
+            2518.129
+          ],
+          "speedup": 1.51,
+          "points": 26.9,
+          "locked_raw_points": 28.5
+        },
+        "standard": {
+          "median_ms": 2473.73,
+          "runs_ms": [
+            2610.813,
+            2473.73,
+            2464.985
+          ],
+          "speedup": 1.537,
+          "points": 27.4,
+          "locked_raw_points": 29.0
+        },
+        "hybrid": {
+          "median_ms": 2269.58,
+          "runs_ms": [
+            2273.477,
+            2269.58,
+            2220.082
+          ],
+          "speedup": 1.675,
+          "points": 29.9,
+          "locked_raw_points": 31.5
+        },
+        "claude_code": {
+          "median_ms": 2823.697,
+          "runs_ms": [
+            2788.384,
+            2941.703,
+            2823.697
+          ],
+          "speedup": 1.346,
+          "points": 23.6,
+          "locked_raw_points": 25.2
+        },
+        "minimal": {
+          "median_ms": 2930.42,
+          "runs_ms": [
+            2930.42,
+            2892.0,
+            3001.181
+          ],
+          "speedup": 1.297,
+          "points": 22.5,
+          "locked_raw_points": 24.1
+        }
+      }
+    },
+    {
+      "case": "input_08",
+      "family": "寄存器堆",
+      "reference_median_ms": 3720.04,
+      "reference_runs_ms": [
+        3720.04,
+        3702.574,
+        3743.323
+      ],
+      "reference_spread_pct": 1.1,
+      "contestants": {
+        "freehand": {
+          "median_ms": 2452.306,
+          "runs_ms": [
+            2452.306,
+            2447.916,
+            2488.437
+          ],
+          "speedup": 1.517,
+          "points": 27.0,
+          "locked_raw_points": 31.1
+        },
+        "standard": {
+          "median_ms": 2442.604,
+          "runs_ms": [
+            2402.302,
+            2466.675,
+            2442.604
+          ],
+          "speedup": 1.523,
+          "points": 27.1,
+          "locked_raw_points": 31.2
+        },
+        "hybrid": {
+          "median_ms": 2343.969,
+          "runs_ms": [
+            2319.435,
+            2417.744,
+            2343.969
+          ],
+          "speedup": 1.587,
+          "points": 28.3,
+          "locked_raw_points": 32.4
+        },
+        "claude_code": {
+          "median_ms": 2799.888,
+          "runs_ms": [
+            2799.888,
+            2973.73,
+            2795.545
+          ],
+          "speedup": 1.329,
+          "points": 23.2,
+          "locked_raw_points": 27.2
+        },
+        "minimal": {
+          "median_ms": 2997.936,
+          "runs_ms": [
+            2997.936,
+            2973.918,
+            3065.795
+          ],
+          "speedup": 1.241,
+          "points": 21.2,
+          "locked_raw_points": 25.3
+        }
+      }
+    },
+    {
+      "case": "input_09",
+      "family": "寄存器堆",
+      "reference_median_ms": 3885.183,
+      "reference_runs_ms": [
+        3885.183,
+        3959.496,
+        3855.597
+      ],
+      "reference_spread_pct": 2.69,
+      "contestants": {
+        "freehand": {
+          "median_ms": 2564.46,
+          "runs_ms": [
+            2525.712,
+            2564.46,
+            2645.016
+          ],
+          "speedup": 1.515,
+          "points": 27.0,
+          "locked_raw_points": 28.7
+        },
+        "standard": {
+          "median_ms": 2607.475,
+          "runs_ms": [
+            2578.838,
+            2650.164,
+            2607.475
+          ],
+          "speedup": 1.49,
+          "points": 26.5,
+          "locked_raw_points": 28.2
+        },
+        "hybrid": {
+          "median_ms": 2424.646,
+          "runs_ms": [
+            2400.298,
+            2424.646,
+            2435.595
+          ],
+          "speedup": 1.602,
+          "points": 28.6,
+          "locked_raw_points": 30.3
+        },
+        "claude_code": {
+          "median_ms": 3010.407,
+          "runs_ms": [
+            2934.221,
+            3010.407,
+            3017.113
+          ],
+          "speedup": 1.291,
+          "points": 22.4,
+          "locked_raw_points": 24.0
+        },
+        "minimal": {
+          "median_ms": 2898.961,
+          "runs_ms": [
+            2850.574,
+            2898.961,
+            3005.212
+          ],
+          "speedup": 1.34,
+          "points": 23.4,
+          "locked_raw_points": 25.1
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1337 @@
+{
+  "evaluated_at": "2026-12-14T19:16:56+0800",
+  "repeats": 5,
+  "avg_reference_ms": 4307.3,
+  "max_reference_spread_pct": 62.8,
+  "standings": [
+    {
+      "key": "hybrid_r1",
+      "label": "DSH Hybrid r1 (xhigh+prio)",
+      "harness": "hybrid",
+      "final_score": 86.0,
+      "geo_sub_ms": 492.6,
+      "avg_ref_ms": 4307.3,
+      "max_iqr_spread_pct": 46.8,
+      "max_full_spread_pct": 172.9,
+      "per_input_points": {
+        "input_01": 81.0,
+        "input_02": 100.0,
+        "input_03": 58.6,
+        "input_04": 82.3,
+        "input_05": 86.0,
+        "input_06": 78.2,
+        "input_07": 96.4,
+        "input_08": 91.4,
+        "input_09": 100.0
+      },
+      "per_input_ms": {
+        "input_01": 414.885,
+        "input_02": 195.33,
+        "input_03": 736.641,
+        "input_04": 497.733,
+        "input_05": 530.161,
+        "input_06": 610.305,
+        "input_07": 612.212,
+        "input_08": 576.042,
+        "input_09": 503.651
+      }
+    },
+    {
+      "key": "freehand_std",
+      "label": "DSH Freehand std (xhigh/std)",
+      "harness": "freehand",
+      "final_score": 80.6,
+      "geo_sub_ms": 567.7,
+      "avg_ref_ms": 4307.3,
+      "max_iqr_spread_pct": 36.8,
+      "max_full_spread_pct": 157.1,
+      "per_input_points": {
+        "input_01": 75.2,
+        "input_02": 100.0,
+        "input_03": 47.6,
+        "input_04": 81.0,
+        "input_05": 78.9,
+        "input_06": 86.9,
+        "input_07": 86.2,
+        "input_08": 80.7,
+        "input_09": 88.8
+      },
+      "per_input_ms": {
+        "input_01": 459.039,
+        "input_02": 252.333,
+        "input_03": 991.164,
+        "input_04": 509.092,
+        "input_05": 599.619,
+        "input_06": 525.237,
+        "input_07": 744.67,
+        "input_08": 710.745,
+        "input_09": 628.534
+      }
+    },
+    {
+      "key": "codex_std",
+      "label": "Codex CLI std (xhigh/std)",
+      "harness": "codex",
+      "final_score": 77.1,
+      "geo_sub_ms": 621.9,
+      "avg_ref_ms": 4307.3,
+      "max_iqr_spread_pct": 21.7,
+      "max_full_spread_pct": 46.4,
+      "per_input_points": {
+        "input_01": 76.6,
+        "input_02": 100.0,
+        "input_03": 42.7,
+        "input_04": 81.5,
+        "input_05": 73.1,
+        "input_06": 83.1,
+        "input_07": 78.8,
+        "input_08": 75.6,
+        "input_09": 82.1
+      },
+      "per_input_ms": {
+        "input_01": 447.328,
+        "input_02": 287.152,
+        "input_03": 1169.026,
+        "input_04": 504.688,
+        "input_05": 668.054,
+        "input_06": 561.376,
+        "input_07": 864.269,
+        "input_08": 788.894,
+        "input_09": 718.171
+      }
+    },
+    {
+      "key": "fh_max",
+      "label": "DSH Freehand max (max+prio)",
+      "harness": "freehand",
+      "final_score": 75.0,
+      "geo_sub_ms": 644.3,
+      "avg_ref_ms": 4307.3,
+      "max_iqr_spread_pct": 206.0,
+      "max_full_spread_pct": 302.8,
+      "per_input_points": {
+        "input_01": 67.9,
+        "input_02": 100.0,
+        "input_03": 42.6,
+        "input_04": 71.8,
+        "input_05": 77.1,
+        "input_06": 86.0,
+        "input_07": 70.2,
+        "input_08": 73.4,
+        "input_09": 86.2
+      },
+      "per_input_ms": {
+        "input_01": 533.579,
+        "input_02": 273.33,
+        "input_03": 1174.499,
+        "input_04": 604.141,
+        "input_05": 617.602,
+        "input_06": 533.436,
+        "input_07": 1028.28,
+        "input_08": 825.063,
+        "input_09": 661.302
+      }
+    },
+    {
+      "key": "hybrid_max",
+      "label": "DSH Hybrid max (max+prio)",
+      "harness": "hybrid",
+      "final_score": 74.7,
+      "geo_sub_ms": 620.7,
+      "avg_ref_ms": 4307.3,
+      "max_iqr_spread_pct": 21.8,
+      "max_full_spread_pct": 154.6,
+      "per_input_points": {
+        "input_01": 71.5,
+        "input_02": 100.0,
+        "input_03": 49.7,
+        "input_04": 78.3,
+        "input_05": 64.6,
+        "input_06": 84.0,
+        "input_07": 73.2,
+        "input_08": 65.6,
+        "input_09": 85.3
+      },
+      "per_input_ms": {
+        "input_01": 496.203,
+        "input_02": 199.705,
+        "input_03": 937.056,
+        "input_04": 532.767,
+        "input_05": 796.503,
+        "input_06": 552.541,
+        "input_07": 967.289,
+        "input_08": 965.147,
+        "input_09": 672.373
+      }
+    },
+    {
+      "key": "codex_prio",
+      "label": "Codex CLI prio (xhigh+prio)",
+      "harness": "codex",
+      "final_score": 72.8,
+      "geo_sub_ms": 654.9,
+      "avg_ref_ms": 4307.3,
+      "max_iqr_spread_pct": 24.1,
+      "max_full_spread_pct": 99.8,
+      "per_input_points": {
+        "input_01": 65.1,
+        "input_02": 100.0,
+        "input_03": 49.5,
+        "input_04": 72.3,
+        "input_05": 74.3,
+        "input_06": 79.2,
+        "input_07": 73.7,
+        "input_08": 65.8,
+        "input_09": 75.6
+      },
+      "per_input_ms": {
+        "input_01": 565.824,
+        "input_02": 235.658,
+        "input_03": 943.07,
+        "input_04": 597.703,
+        "input_05": 651.668,
+        "input_06": 599.686,
+        "input_07": 959.358,
+        "input_08": 960.697,
+        "input_09": 818.369
+      }
+    },
+    {
+      "key": "hybrid_r2",
+      "label": "DSH Hybrid r2 (xhigh+prio)",
+      "harness": "hybrid",
+      "final_score": 72.6,
+      "geo_sub_ms": 657.1,
+      "avg_ref_ms": 4307.3,
+      "max_iqr_spread_pct": 19.3,
+      "max_full_spread_pct": 92.8,
+      "per_input_points": {
+        "input_01": 73.0,
+        "input_02": 100.0,
+        "input_03": 47.0,
+        "input_04": 77.9,
+        "input_05": 63.6,
+        "input_06": 76.8,
+        "input_07": 70.7,
+        "input_08": 67.6,
+        "input_09": 77.0
+      },
+      "per_input_ms": {
+        "input_01": 480.953,
+        "input_02": 230.081,
+        "input_03": 1008.493,
+        "input_04": 536.353,
+        "input_05": 812.894,
+        "input_06": 624.667,
+        "input_07": 1019.438,
+        "input_08": 927.087,
+        "input_09": 795.474
+      }
+    },
+    {
+      "key": "fh_prio",
+      "label": "DSH Freehand prio (xhigh+prio)",
+      "harness": "freehand",
+      "final_score": 66.8,
+      "geo_sub_ms": 763.9,
+      "avg_ref_ms": 4307.3,
+      "max_iqr_spread_pct": 180.6,
+      "max_full_spread_pct": 287.6,
+      "per_input_points": {
+        "input_01": 61.9,
+        "input_02": 100.0,
+        "input_03": 43.1,
+        "input_04": 62.5,
+        "input_05": 66.8,
+        "input_06": 67.4,
+        "input_07": 67.2,
+        "input_08": 63.7,
+        "input_09": 68.2
+      },
+      "per_input_ms": {
+        "input_01": 604.849,
+        "input_02": 288.329,
+        "input_03": 1154.112,
+        "input_04": 731.815,
+        "input_05": 760.894,
+        "input_06": 755.676,
+        "input_07": 1093.105,
+        "input_08": 1006.619,
+        "input_09": 950.194
+      }
+    }
+  ],
+  "per_input": [
+    {
+      "case": "input_01",
+      "family": "深链",
+      "reference_median_ms": 3616.028,
+      "reference_spread_pct": 8.8,
+      "reference_runs_ms": [
+        3672.516,
+        3616.028,
+        3548.351,
+        3859.288,
+        3558.755
+      ],
+      "contestants": {
+        "hybrid_r1": {
+          "status": "PASS",
+          "median_ms": 414.885,
+          "runs_ms": [
+            414.885,
+            419.191,
+            383.427,
+            373.803,
+            430.132
+          ],
+          "speedup": 8.716,
+          "points": 81.0
+        },
+        "hybrid_max": {
+          "status": "PASS",
+          "median_ms": 496.203,
+          "runs_ms": [
+            496.203,
+            540.892,
+            438.357,
+            447.486,
+            655.023
+          ],
+          "speedup": 7.287,
+          "points": 71.5
+        },
+        "hybrid_r2": {
+          "status": "PASS",
+          "median_ms": 480.953,
+          "runs_ms": [
+            480.953,
+            463.359,
+            530.986,
+            472.164,
+            523.942
+          ],
+          "speedup": 7.518,
+          "points": 73.0
+        },
+        "codex_std": {
+          "status": "PASS",
+          "median_ms": 447.328,
+          "runs_ms": [
+            447.328,
+            426.645,
+            377.988,
+            469.962,
+            497.69
+          ],
+          "speedup": 8.084,
+          "points": 76.6
+        },
+        "codex_prio": {
+          "status": "PASS",
+          "median_ms": 565.824,
+          "runs_ms": [
+            624.124,
+            606.889,
+            565.824,
+            553.84,
+            546.013
+          ],
+          "speedup": 6.391,
+          "points": 65.1
+        },
+        "freehand_std": {
+          "status": "PASS",
+          "median_ms": 459.039,
+          "runs_ms": [
+            459.039,
+            477.149,
+            421.094,
+            411.028,
+            463.324
+          ],
+          "speedup": 7.877,
+          "points": 75.2
+        },
+        "fh_max": {
+          "status": "PASS",
+          "median_ms": 533.579,
+          "runs_ms": [
+            609.577,
+            533.579,
+            530.498,
+            616.041,
+            526.695
+          ],
+          "speedup": 6.777,
+          "points": 67.9
+        },
+        "fh_prio": {
+          "status": "PASS",
+          "median_ms": 604.849,
+          "runs_ms": [
+            604.849,
+            798.348,
+            568.109,
+            619.281,
+            516.37
+          ],
+          "speedup": 5.978,
+          "points": 61.9
+        }
+      }
+    },
+    {
+      "case": "input_02",
+      "family": "深链",
+      "reference_median_ms": 4030.546,
+      "reference_spread_pct": 27.7,
+      "reference_runs_ms": [
+        3534.567,
+        3567.271,
+        4030.546,
+        4513.035,
+        4326.889
+      ],
+      "contestants": {
+        "hybrid_r1": {
+          "status": "PASS",
+          "median_ms": 195.33,
+          "runs_ms": [
+            194.0,
+            158.849,
+            195.33,
+            250.829,
+            206.767
+          ],
+          "speedup": 20.635,
+          "points": 100.0
+        },
+        "hybrid_max": {
+          "status": "PASS",
+          "median_ms": 199.705,
+          "runs_ms": [
+            167.569,
+            173.884,
+            199.705,
+            202.39,
+            213.791
+          ],
+          "speedup": 20.182,
+          "points": 100.0
+        },
+        "hybrid_r2": {
+          "status": "PASS",
+          "median_ms": 230.081,
+          "runs_ms": [
+            210.597,
+            208.998,
+            230.081,
+            254.913,
+            288.5
+          ],
+          "speedup": 17.518,
+          "points": 100.0
+        },
+        "codex_std": {
+          "status": "PASS",
+          "median_ms": 287.152,
+          "runs_ms": [
+            287.152,
+            263.549,
+            281.21,
+            308.595,
+            328.595
+          ],
+          "speedup": 14.036,
+          "points": 100.0
+        },
+        "codex_prio": {
+          "status": "PASS",
+          "median_ms": 235.658,
+          "runs_ms": [
+            213.539,
+            216.856,
+            258.369,
+            238.058,
+            235.658
+          ],
+          "speedup": 17.103,
+          "points": 100.0
+        },
+        "freehand_std": {
+          "status": "PASS",
+          "median_ms": 252.333,
+          "runs_ms": [
+            211.518,
+            252.333,
+            204.416,
+            278.047,
+            279.027
+          ],
+          "speedup": 15.973,
+          "points": 100.0
+        },
+        "fh_max": {
+          "status": "PASS",
+          "median_ms": 273.33,
+          "runs_ms": [
+            229.423,
+            283.616,
+            231.592,
+            302.709,
+            273.33
+          ],
+          "speedup": 14.746,
+          "points": 100.0
+        },
+        "fh_prio": {
+          "status": "PASS",
+          "median_ms": 288.329,
+          "runs_ms": [
+            271.762,
+            281.308,
+            288.329,
+            331.614,
+            306.844
+          ],
+          "speedup": 13.979,
+          "points": 100.0
+        }
+      }
+    },
+    {
+      "case": "input_03",
+      "family": "深链",
+      "reference_median_ms": 4033.664,
+      "reference_spread_pct": 62.8,
+      "reference_runs_ms": [
+        4864.608,
+        6390.281,
+        3924.974,
+        4027.891,
+        4033.664
+      ],
+      "contestants": {
+        "hybrid_r1": {
+          "status": "PASS",
+          "median_ms": 736.641,
+          "runs_ms": [
+            1801.266,
+            1021.622,
+            736.641,
+            659.969,
+            677.052
+          ],
+          "speedup": 5.476,
+          "points": 58.6
+        },
+        "hybrid_max": {
+          "status": "PASS",
+          "median_ms": 937.056,
+          "runs_ms": [
+            2162.076,
+            999.673,
+            937.056,
+            906.084,
+            849.171
+          ],
+          "speedup": 4.305,
+          "points": 49.7
+        },
+        "hybrid_r2": {
+          "status": "PASS",
+          "median_ms": 1008.493,
+          "runs_ms": [
+            1008.493,
+            964.815,
+            1128.775,
+            926.2,
+            1175.769
+          ],
+          "speedup": 4.0,
+          "points": 47.0
+        },
+        "codex_std": {
+          "status": "PASS",
+          "median_ms": 1169.026,
+          "runs_ms": [
+            1576.56,
+            1076.994,
+            1133.229,
+            1386.976,
+            1169.026
+          ],
+          "speedup": 3.45,
+          "points": 42.7
+        },
+        "codex_prio": {
+          "status": "PASS",
+          "median_ms": 943.07,
+          "runs_ms": [
+            883.162,
+            1764.185,
+            968.268,
+            943.07,
+            919.532
+          ],
+          "speedup": 4.277,
+          "points": 49.5
+        },
+        "freehand_std": {
+          "status": "PASS",
+          "median_ms": 991.164,
+          "runs_ms": [
+            1339.545,
+            2332.113,
+            974.405,
+            907.041,
+            991.164
+          ],
+          "speedup": 4.07,
+          "points": 47.6
+        },
+        "fh_max": {
+          "status": "PASS",
+          "median_ms": 1174.499,
+          "runs_ms": [
+            3980.769,
+            3567.85,
+            988.307,
+            1148.304,
+            1174.499
+          ],
+          "speedup": 3.434,
+          "points": 42.6
+        },
+        "fh_prio": {
+          "status": "PASS",
+          "median_ms": 1154.112,
+          "runs_ms": [
+            3919.034,
+            3151.65,
+            1011.019,
+            1067.154,
+            1154.112
+          ],
+          "speedup": 3.495,
+          "points": 43.1
+        }
+      }
+    },
+    {
+      "case": "input_04",
+      "family": "阵列乘法器",
+      "reference_median_ms": 4435.488,
+      "reference_spread_pct": 16.4,
+      "reference_runs_ms": [
+        4415.278,
+        4413.792,
+        4435.488,
+        5138.215,
+        4898.832
+      ],
+      "contestants": {
+        "hybrid_r1": {
+          "status": "PASS",
+          "median_ms": 497.733,
+          "runs_ms": [
+            485.087,
+            510.274,
+            497.733,
+            481.476,
+            524.157
+          ],
+          "speedup": 8.911,
+          "points": 82.3
+        },
+        "hybrid_max": {
+          "status": "PASS",
+          "median_ms": 532.767,
+          "runs_ms": [
+            532.072,
+            499.79,
+            532.767,
+            560.908,
+            756.454
+          ],
+          "speedup": 8.325,
+          "points": 78.3
+        },
+        "hybrid_r2": {
+          "status": "PASS",
+          "median_ms": 536.353,
+          "runs_ms": [
+            551.271,
+            481.881,
+            536.353,
+            500.11,
+            929.227
+          ],
+          "speedup": 8.27,
+          "points": 77.9
+        },
+        "codex_std": {
+          "status": "PASS",
+          "median_ms": 504.688,
+          "runs_ms": [
+            504.688,
+            480.011,
+            503.659,
+            531.847,
+            674.19
+          ],
+          "speedup": 8.789,
+          "points": 81.5
+        },
+        "codex_prio": {
+          "status": "PASS",
+          "median_ms": 597.703,
+          "runs_ms": [
+            652.53,
+            561.058,
+            597.703,
+            550.866,
+            749.085
+          ],
+          "speedup": 7.421,
+          "points": 72.3
+        },
+        "freehand_std": {
+          "status": "PASS",
+          "median_ms": 509.092,
+          "runs_ms": [
+            509.092,
+            489.172,
+            490.015,
+            510.496,
+            550.329
+          ],
+          "speedup": 8.713,
+          "points": 81.0
+        },
+        "fh_max": {
+          "status": "PASS",
+          "median_ms": 604.141,
+          "runs_ms": [
+            625.095,
+            586.714,
+            518.138,
+            604.141,
+            728.451
+          ],
+          "speedup": 7.342,
+          "points": 71.8
+        },
+        "fh_prio": {
+          "status": "PASS",
+          "median_ms": 731.815,
+          "runs_ms": [
+            720.345,
+            731.815,
+            687.889,
+            743.523,
+            768.753
+          ],
+          "speedup": 6.061,
+          "points": 62.5
+        }
+      }
+    },
+    {
+      "case": "input_05",
+      "family": "阵列乘法器",
+      "reference_median_ms": 5039.164,
+      "reference_spread_pct": 7.7,
+      "reference_runs_ms": [
+        4959.966,
+        5262.441,
+        5039.164,
+        4885.458,
+        5131.845
+      ],
+      "contestants": {
+        "hybrid_r1": {
+          "status": "PASS",
+          "median_ms": 530.161,
+          "runs_ms": [
+            530.161,
+            678.897,
+            514.661,
+            539.377,
+            481.769
+          ],
+          "speedup": 9.505,
+          "points": 86.0
+        },
+        "hybrid_max": {
+          "status": "PASS",
+          "median_ms": 796.503,
+          "runs_ms": [
+            796.503,
+            860.572,
+            699.094,
+            929.203,
+            726.898
+          ],
+          "speedup": 6.327,
+          "points": 64.6
+        },
+        "hybrid_r2": {
+          "status": "PASS",
+          "median_ms": 812.894,
+          "runs_ms": [
+            1016.875,
+            862.159,
+            724.403,
+            812.894,
+            727.778
+          ],
+          "speedup": 6.199,
+          "points": 63.6
+        },
+        "codex_std": {
+          "status": "PASS",
+          "median_ms": 668.054,
+          "runs_ms": [
+            730.633,
+            558.155,
+            635.691,
+            672.818,
+            668.054
+          ],
+          "speedup": 7.543,
+          "points": 73.1
+        },
+        "codex_prio": {
+          "status": "PASS",
+          "median_ms": 651.668,
+          "runs_ms": [
+            839.283,
+            701.308,
+            651.668,
+            574.755,
+            562.814
+          ],
+          "speedup": 7.733,
+          "points": 74.3
+        },
+        "freehand_std": {
+          "status": "PASS",
+          "median_ms": 599.619,
+          "runs_ms": [
+            695.898,
+            593.309,
+            830.373,
+            599.619,
+            550.644
+          ],
+          "speedup": 8.404,
+          "points": 78.9
+        },
+        "fh_max": {
+          "status": "PASS",
+          "median_ms": 617.602,
+          "runs_ms": [
+            588.877,
+            688.099,
+            617.602,
+            624.762,
+            518.391
+          ],
+          "speedup": 8.159,
+          "points": 77.1
+        },
+        "fh_prio": {
+          "status": "PASS",
+          "median_ms": 760.894,
+          "runs_ms": [
+            1037.069,
+            792.996,
+            760.894,
+            735.843,
+            725.663
+          ],
+          "speedup": 6.623,
+          "points": 66.8
+        }
+      }
+    },
+    {
+      "case": "input_06",
+      "family": "阵列乘法器",
+      "reference_median_ms": 5069.18,
+      "reference_spread_pct": 4.4,
+      "reference_runs_ms": [
+        4959.231,
+        5092.824,
+        5176.406,
+        4981.897,
+        5069.18
+      ],
+      "contestants": {
+        "hybrid_r1": {
+          "status": "PASS",
+          "median_ms": 610.305,
+          "runs_ms": [
+            623.075,
+            551.171,
+            541.22,
+            610.305,
+            683.948
+          ],
+          "speedup": 8.306,
+          "points": 78.2
+        },
+        "hybrid_max": {
+          "status": "PASS",
+          "median_ms": 552.541,
+          "runs_ms": [
+            812.234,
+            507.898,
+            511.902,
+            552.541,
+            632.357
+          ],
+          "speedup": 9.174,
+          "points": 84.0
+        },
+        "hybrid_r2": {
+          "status": "PASS",
+          "median_ms": 624.667,
+          "runs_ms": [
+            677.94,
+            601.747,
+            624.667,
+            687.756,
+            586.475
+          ],
+          "speedup": 8.115,
+          "points": 76.8
+        },
+        "codex_std": {
+          "status": "PASS",
+          "median_ms": 561.376,
+          "runs_ms": [
+            571.811,
+            540.431,
+            526.758,
+            619.453,
+            561.376
+          ],
+          "speedup": 9.03,
+          "points": 83.1
+        },
+        "codex_prio": {
+          "status": "PASS",
+          "median_ms": 599.686,
+          "runs_ms": [
+            740.242,
+            595.553,
+            560.88,
+            848.478,
+            599.686
+          ],
+          "speedup": 8.453,
+          "points": 79.2
+        },
+        "freehand_std": {
+          "status": "PASS",
+          "median_ms": 525.237,
+          "runs_ms": [
+            525.237,
+            517.333,
+            508.449,
+            604.933,
+            578.318
+          ],
+          "speedup": 9.651,
+          "points": 86.9
+        },
+        "fh_max": {
+          "status": "PASS",
+          "median_ms": 533.436,
+          "runs_ms": [
+            533.436,
+            558.999,
+            507.772,
+            552.579,
+            518.249
+          ],
+          "speedup": 9.503,
+          "points": 86.0
+        },
+        "fh_prio": {
+          "status": "PASS",
+          "median_ms": 755.676,
+          "runs_ms": [
+            738.577,
+            755.676,
+            721.946,
+            757.741,
+            782.949
+          ],
+          "speedup": 6.708,
+          "points": 67.4
+        }
+      }
+    },
+    {
+      "case": "input_07",
+      "family": "寄存器堆",
+      "reference_median_ms": 4573.503,
+      "reference_spread_pct": 3.1,
+      "reference_runs_ms": [
+        4654.109,
+        4573.503,
+        4564.489,
+        4515.276,
+        4613.505
+      ],
+      "contestants": {
+        "hybrid_r1": {
+          "status": "PASS",
+          "median_ms": 612.212,
+          "runs_ms": [
+            612.212,
+            687.21,
+            568.5,
+            635.4,
+            568.572
+          ],
+          "speedup": 7.47,
+          "points": 96.4
+        },
+        "hybrid_max": {
+          "status": "PASS",
+          "median_ms": 967.289,
+          "runs_ms": [
+            1130.206,
+            967.289,
+            892.058,
+            955.44,
+            1136.314
+          ],
+          "speedup": 4.728,
+          "points": 73.2
+        },
+        "hybrid_r2": {
+          "status": "PASS",
+          "median_ms": 1019.438,
+          "runs_ms": [
+            1196.257,
+            1008.01,
+            976.896,
+            1019.438,
+            1411.755
+          ],
+          "speedup": 4.486,
+          "points": 70.7
+        },
+        "codex_std": {
+          "status": "PASS",
+          "median_ms": 864.269,
+          "runs_ms": [
+            995.277,
+            860.056,
+            764.177,
+            998.348,
+            864.269
+          ],
+          "speedup": 5.292,
+          "points": 78.8
+        },
+        "codex_prio": {
+          "status": "PASS",
+          "median_ms": 959.358,
+          "runs_ms": [
+            1060.008,
+            974.872,
+            959.358,
+            878.665,
+            891.99
+          ],
+          "speedup": 4.767,
+          "points": 73.7
+        },
+        "freehand_std": {
+          "status": "PASS",
+          "median_ms": 744.67,
+          "runs_ms": [
+            926.044,
+            711.175,
+            745.923,
+            744.67,
+            740.087
+          ],
+          "speedup": 6.142,
+          "points": 86.2
+        },
+        "fh_max": {
+          "status": "PASS",
+          "median_ms": 1028.28,
+          "runs_ms": [
+            1222.682,
+            879.429,
+            1035.193,
+            815.327,
+            1028.28
+          ],
+          "speedup": 4.448,
+          "points": 70.2
+        },
+        "fh_prio": {
+          "status": "PASS",
+          "median_ms": 1093.105,
+          "runs_ms": [
+            1172.23,
+            1084.929,
+            1149.449,
+            1093.105,
+            985.172
+          ],
+          "speedup": 4.184,
+          "points": 67.2
+        }
+      }
+    },
+    {
+      "case": "input_08",
+      "family": "寄存器堆",
+      "reference_median_ms": 3909.367,
+      "reference_spread_pct": 9.5,
+      "reference_runs_ms": [
+        3838.653,
+        3894.191,
+        3945.095,
+        3909.367,
+        4204.177
+      ],
+      "contestants": {
+        "hybrid_r1": {
+          "status": "PASS",
+          "median_ms": 576.042,
+          "runs_ms": [
+            551.738,
+            576.042,
+            587.385,
+            576.345,
+            569.552
+          ],
+          "speedup": 6.787,
+          "points": 91.4
+        },
+        "hybrid_max": {
+          "status": "PASS",
+          "median_ms": 965.147,
+          "runs_ms": [
+            965.147,
+            1044.405,
+            896.078,
+            1002.373,
+            919.796
+          ],
+          "speedup": 4.051,
+          "points": 65.6
+        },
+        "hybrid_r2": {
+          "status": "PASS",
+          "median_ms": 927.087,
+          "runs_ms": [
+            1090.806,
+            927.087,
+            855.178,
+            1030.474,
+            901.267
+          ],
+          "speedup": 4.217,
+          "points": 67.6
+        },
+        "codex_std": {
+          "status": "PASS",
+          "median_ms": 788.894,
+          "runs_ms": [
+            845.911,
+            718.66,
+            722.467,
+            796.564,
+            788.894
+          ],
+          "speedup": 4.956,
+          "points": 75.6
+        },
+        "codex_prio": {
+          "status": "PASS",
+          "median_ms": 960.697,
+          "runs_ms": [
+            938.406,
+            946.131,
+            960.697,
+            1070.146,
+            1017.299
+          ],
+          "speedup": 4.069,
+          "points": 65.8
+        },
+        "freehand_std": {
+          "status": "PASS",
+          "median_ms": 710.745,
+          "runs_ms": [
+            721.591,
+            718.835,
+            672.521,
+            649.244,
+            710.745
+          ],
+          "speedup": 5.5,
+          "points": 80.7
+        },
+        "fh_max": {
+          "status": "PASS",
+          "median_ms": 825.063,
+          "runs_ms": [
+            825.063,
+            895.178,
+            818.579,
+            874.266,
+            805.863
+          ],
+          "speedup": 4.738,
+          "points": 73.4
+        },
+        "fh_prio": {
+          "status": "PASS",
+          "median_ms": 1006.619,
+          "runs_ms": [
+            1078.616,
+            958.7,
+            1250.964,
+            1006.619,
+            945.183
+          ],
+          "speedup": 3.884,
+          "points": 63.7
+        }
+      }
+    },
+    {
+      "case": "input_09",
+      "family": "寄存器堆",
+      "reference_median_ms": 4058.81,
+      "reference_spread_pct": 9.2,
+      "reference_runs_ms": [
+        4002.501,
+        4311.765,
+        4191.146,
+        4058.81,
+        3948.323
+      ],
+      "contestants": {
+        "hybrid_r1": {
+          "status": "PASS",
+          "median_ms": 503.651,
+          "runs_ms": [
+            548.272,
+            487.109,
+            535.296,
+            503.651,
+            476.39
+          ],
+          "speedup": 8.059,
+          "points": 100.0
+        },
+        "hybrid_max": {
+          "status": "PASS",
+          "median_ms": 672.373,
+          "runs_ms": [
+            713.86,
+            677.571,
+            661.033,
+            672.373,
+            643.798
+          ],
+          "speedup": 6.037,
+          "points": 85.3
+        },
+        "hybrid_r2": {
+          "status": "PASS",
+          "median_ms": 795.474,
+          "runs_ms": [
+            812.867,
+            795.474,
+            730.535,
+            768.418,
+            845.458
+          ],
+          "speedup": 5.102,
+          "points": 77.0
+        },
+        "codex_std": {
+          "status": "PASS",
+          "median_ms": 718.171,
+          "runs_ms": [
+            778.283,
+            708.732,
+            718.171,
+            685.375,
+            726.364
+          ],
+          "speedup": 5.652,
+          "points": 82.1
+        },
+        "codex_prio": {
+          "status": "PASS",
+          "median_ms": 818.369,
+          "runs_ms": [
+            818.369,
+            813.742,
+            853.573,
+            857.575,
+            811.873
+          ],
+          "speedup": 4.96,
+          "points": 75.6
+        },
+        "freehand_std": {
+          "status": "PASS",
+          "median_ms": 628.534,
+          "runs_ms": [
+            600.855,
+            630.251,
+            653.796,
+            628.534,
+            591.508
+          ],
+          "speedup": 6.458,
+          "points": 88.8
+        },
+        "fh_max": {
+          "status": "PASS",
+          "median_ms": 661.302,
+          "runs_ms": [
+            646.106,
+            759.113,
+            647.894,
+            704.405,
+            661.302
+          ],
+          "speedup": 6.138,
+          "points": 86.2
+        },
+        "fh_prio": {
+          "status": "PASS",
+          "median_ms": 950.194,
+          "runs_ms": [
+            908.175,
+            944.191,
+            954.28,
+            1000.779,
+            950.194
+          ],
+          "speedup": 4.272,
+          "points": 68.2
+        }
+      }
+    }
+  ]
+}
