@@ -23,7 +23,7 @@
 | `astra_hybrid_r2` | DSH Hybrid `0.3.9` | `xhigh`/fast | 60.2m | deadline | 75.2 (`4536ms`) | 3,590 | 334 | 44.53M (98.30%) | 104.8K / 33.9K | 233.9K | [cpp](solutions/gpt-6.3-astra/dsh_hybrid_xhigh_fast_r2.cpp) |
 | `astra_hybrid_max` | DSH Hybrid `0.3.9` | `max`/fast | 49.8m | 5h 额度耗尽 | 80.5 (`4081ms`) | 3,587 | 237 | 29.75M (99.52%) | 113.5K / 51.1K | 219.9K | [cpp](solutions/gpt-6.3-astra/dsh_hybrid_max_fast.cpp) |
 | `astra_hybrid_persona_off` | DSH Hybrid `0.3.9` | `xhigh`/fast (空 Persona) | 59.8m | `<1m` | 87.0 (`3414ms`) | 3,599 | 287 | 33.69M (98.56%) | 100.4K / 33.5K | 205.1K | [cpp](solutions/gpt-6.3-astra/dsh_hybrid_persona_off.cpp) |
-| `astra_hybrid_persona_on` | DSH Hybrid `0.3.9` | `xhigh`/fast (含 Persona) | 58.3m | overload | 82.5 (`3404ms`) | 3,620 | 200 | 21.87M (99.07%) | 93.0K / 40.9K | 202.0K | [cpp](solutions/gpt-6.3-astra/dsh_hybrid_persona_on.cpp) |
+| `astra_hybrid_persona_on` | DSH Hybrid `0.3.9` | `xhigh`/fast (含 Persona) | 43.5m *(有效，双号429)* | 5h 额度耗尽 | 82.5 (`3404ms`) | 3,620 | 200 | 21.87M (99.07%) | 93.0K / 40.9K | 202.0K | [cpp](solutions/gpt-6.3-astra/dsh_hybrid_persona_on.cpp) |
 | `astra_freehand_std` | DSH Freehand `0.3.8` | `xhigh`/std | 59.6m | `<1m` | 81.2 (`4230ms`) | 447 | 136 | 14.87M (99.04%) | 57.5K / 20.4K | 178.3K | [cpp](solutions/gpt-6.3-astra/dsh_freehand_xhigh_std.cpp) |
 | `astra_freehand_prio` | DSH Freehand `0.3.8` | `xhigh`/fast | 59.6m | `<1m` | 72.2 (`4471ms`) | 449 | 148 | 16.19M (99.12%) | 68.5K / 30.7K | 187.7K | [cpp](solutions/gpt-6.3-astra/dsh_freehand_xhigh_fast.cpp) |
 | `astra_freehand_max` | DSH Freehand `0.3.9` | `max`/fast (30+30m) | 59.5m | near deadline | 75.6 (`4486ms`) | 457 | 151 | 17.92M (98.38%) | 67.4K / 25.0K | 205.7K | [cpp](solutions/gpt-6.3-astra/dsh_freehand_max_fast.cpp) |
@@ -81,17 +81,17 @@
 
 ### 1.4 `Hybrid` Persona ON vs OFF A/B（2026-12-18）
 
-验证去掉 `codex-hybrid` 默认身份首行 `"You are Codex, a coding agent based on the {{model}} model."` 后，是否会影响 Astra 表现。同炉 5 轮 H2H（共享基线 `3406.7ms`，未锁频同炉，离散度 `7.6%`），完整数据见 [astra_persona_ab_h2h.json](data/astra_persona_ab_h2h.json)：
+对比 `codex-hybrid` 是否保留默认身份首行 `"You are Codex, a coding agent based on the {{model}} model."`。同炉 5 轮 H2H（共享基线 `3406.7ms`，未锁频同炉，离散度 `7.6%`），完整数据见 [astra_persona_ab_h2h.json](data/astra_persona_ab_h2h.json)：
 
-| 方案 | 同炉 H2H 分 | 几何均时 | 步数 | 顶层工具构成 |
-| --- | ---: | ---: | ---: | --- |
-| `Hybrid r1`（此前，ON） | 90.0 | 361.4ms | 247 | `run_code` 132, `bash` 95, `inspect` 16, `apply_patch` 3 |
-| **`Hybrid persona OFF`（新，空前缀）** | **87.8** | **393.7ms** | **287** | `run_code` 164, `bash` 101, `inspect` 12, `apply_patch` 9 |
-| `Freehand std`（此前，OFF） | 83.5 | 424.6ms | 136 | `bash` 135 |
-| `Hybrid r2`（此前，ON） | 80.9 | 435.7ms | 334 | `run_code` 205, `bash` 98, `inspect` 25, `apply_patch` 6 |
-| **`Hybrid persona ON`（新，含前缀）** | **80.4** | **440.7ms** | **200** | `run_code` 103, `bash` 74, `inspect` 20, `apply_patch` 3 |
+| 方案 | 同炉 H2H 分 | 几何均时 | 有效时长 / 步数 | 推理 tok（均值/步） | 顶层工具构成 |
+| --- | ---: | ---: | :---: | :---: | --- |
+| `Hybrid r1`（此前，ON） | 90.0 | 361.4ms | 59.9m / 247 | 47.7K（193/步） | `run_code` 132, `bash` 95, `inspect` 16, `apply_patch` 3 |
+| **`Hybrid persona OFF`（新，空前缀）** | **87.8** | **393.7ms** | **59.8m / 287** | 33.5K（117/步） | `run_code` 164, `bash` 101, `inspect` 12, `apply_patch` 9 |
+| `Freehand std`（此前，OFF） | 83.5 | 424.6ms | 59.6m / 136 | 20.4K（150/步） | `bash` 135 |
+| `Hybrid r2`（此前，ON） | 80.9 | 435.7ms | 60.2m / 334 | 33.9K（101/步） | `run_code` 205, `bash` 98, `inspect` 25, `apply_patch` 6 |
+| **`Hybrid persona ON`（新，含前缀）** | **80.4** | **440.7ms** | **43.5m / 200** | 40.9K（205/步） | `run_code` 103, `bash` 74, `inspect` 20, `apply_patch` 3 |
 
-结论：去掉 `"You are Codex..."` 未观察到负面影响（在合理方差内反而略高），因此后来在插件默认配置中直接留空。
+> **变量干扰说明**：这组 A/B **不够严格**——先跑的 `persona OFF` 在第 52.8 分钟用完 1 号账号后切到 2 号账号跑满 60 分钟，导致紧接着启动的 `persona ON` 在第 **43.5 分钟（200 步）** 就双号撞 429 提前终止（后续 14.8 分钟均为重连报错空转），少了约 16.5 分钟有效作答时间。另外两轮的单步节奏也存在差异（`ON` 为 `205` 推理 tok/步、`340` 次 thinking 段；`OFF` 为 `117` 推理 tok/步、`211` 次 thinking 段），但结合历史上 `Hybrid r1`（ON，`193`/步，`90.0`）与 `Hybrid r2`（ON，`101`/步，`80.9`），单轮样本仍无法剥离是人格提示本身的影响还是单次波动，暂不下“加不加人格提示有无区别”的结论。
 
 ---
 
