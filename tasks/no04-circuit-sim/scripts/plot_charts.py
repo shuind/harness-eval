@@ -13,7 +13,7 @@ ASSETS_DIR = ROOT / "assets"
 ASSETS_DIR.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams.update({
-    "font.sans-serif": ["Microsoft YaHei", "SimHei", "DejaVu Sans"],
+    "font.sans-serif": ["Microsoft YaHei", "SimHei", "Noto Sans CJK SC", "DejaVu Sans"],
     "axes.unicode_minus": False,
     "figure.facecolor": "#ffffff",
     "axes.facecolor": "#ffffff",
@@ -49,8 +49,8 @@ def style_axes(ax, grid_axis="x"):
 
 
 def plot_scores_overview():
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.2, 5.6), dpi=200)
-    fig.subplots_adjust(left=0.075, right=0.97, top=0.82, bottom=0.22, wspace=0.32)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(14.0, 6.8), dpi=200)
+    fig.subplots_adjust(left=0.065, right=0.975, top=0.84, bottom=0.19, wspace=0.36)
 
     # --- Left Panel: GPT-6.3-Astra locked-freq H2H scatter + group mean ---
     groups = [
@@ -98,8 +98,6 @@ def plot_scores_overview():
         scores = [s for s, _, _ in g["all8"]]
         lo, hi = min(scores), max(scores)
         ax1.plot([x, x], [lo, hi], color=g["color"], alpha=0.28, linewidth=6.0, solid_capstyle="round", zorder=2)
-
-        # Horizontal mean bar (subtle dashed + dark solid center)
         ax1.plot([x - 0.18, x + 0.18], [g["mean"], g["mean"]], color=C_DARK, linewidth=2.3, zorder=4)
 
         for s, txt, dy in g["all8"]:
@@ -111,7 +109,6 @@ def plot_scores_overview():
             ax1.scatter(x, es, s=64, facecolors="#ffffff", edgecolors=g["color"], linewidth=1.8, zorder=6)
             ax1.text(x + 0.11, es + edy, etxt, va="center", ha="left", fontsize=7.8, color=C_MUTED)
 
-    # Legend for Left Panel
     h_mean = plt.Line2D([0], [0], color=C_DARK, lw=2.3, label="组内均值（8 轮锁频）")
     h_extra = plt.Line2D([0], [0], marker="o", color="w", markerfacecolor="#ffffff", markeredgecolor=C_CORAL, markeredgewidth=1.7, markersize=6.5, label="* 三强锁频另测（4268ms）")
     ax1.legend(handles=[h_mean, h_extra], loc="lower left", frameon=True, facecolor="#ffffff", edgecolor="#e5e7eb", fontsize=7.8)
@@ -123,51 +120,66 @@ def plot_scores_overview():
     ax1.set_ylabel("锁频 H2H 总分（满分 100）", fontsize=9.3)
     ax1.set_title("A. GPT-6.3-Astra：99% 锁频同场分布（3.30 GHz）", fontsize=10.5, fontweight="bold", pad=12, loc="left")
 
-    # --- Right Panel: DeepSeek-V4.1-Flash-1214 same-oven H2H ---
+    # --- Right Panel: DeepSeek-V4.1-Flash-1214 unified 11-way same-oven H2H ---
+    # Categories: "zero_jit" (zero persona + JIT), "persona_jit" (default persona + JIT),
+    #             "ablation_no_jit" (Freehand + custom incentive persona), "persona_no_jit" (default persona, interpreter)
     ds_items = [
-        ("DSH Freehand r2*\n(0.3.9 · 独立官测)", 41.5, True, True),
-        ("DSH Freehand r1\n(0.3.9)", 39.5, True, False),
-        ("DSH Standard\n(0.2.2-rc.5)", 31.0, True, False),
-        ("DSH Hybrid\n(0.3.9)", 27.0, False, False),
-        ("Claude Code\n(2.1.318 · 1M)", 19.8, False, False),
-        ("DSH Minimal\n(0.2.2-rc.5)", 19.0, False, False),
+        ("Freehand 0.3.9 (r2 · 零提示词)", 39.6, "zero_jit", "AVX2 JIT（官测 41.5）"),
+        ("Hybrid 0.3.14 (空 Persona · 8工具)", 37.0, "zero_jit", "AVX2 JIT（官测 41.7）"),
+        ("Freehand 0.3.9 (r1 · 零提示词)", 35.3, "zero_jit", "AVX2 JIT（官测 40.2）"),
+        ("Standard 0.2.2 (默认 Persona)", 29.5, "persona_jit", "AVX2 JIT"),
+        ("Freehand + 品味激励 (244c)", 28.4, "ablation_no_jit", "冷热分层解释器（官测 31.3）"),
+        ("Freehand + 激进跃迁 (135c)", 27.3, "ablation_no_jit", "代数综合 + 解释器"),
+        ("Hybrid 0.3.9 (含 Codex Persona)", 26.7, "persona_no_jit", "字节码解释器"),
+        ("Claude Code 2.1.318 (1M)", 20.4, "persona_no_jit", "位切片解释器"),
+        ("Minimal 0.2.2 (助手 Persona)", 19.2, "persona_no_jit", "掩码表解释器"),
+        ("pi 1.9.0 (默认 4 工具)", 19.1, "persona_no_jit", "字节码解释器"),
+        ("Freehand + 第一人称专家 (149c)", 18.3, "ablation_no_jit", "写 JIT 后误判回滚"),
     ]
+
+    cat_color = {
+        "zero_jit": C_TEAL,
+        "persona_jit": C_BLUE,
+        "ablation_no_jit": C_AMBER,
+        "persona_no_jit": C_GRAY,
+    }
 
     style_axes(ax2, grid_axis="x")
     y_pos = np.arange(len(ds_items))[::-1]
-    for y, (lbl, val, is_jit, is_solo) in zip(y_pos, ds_items):
-        color = C_TEAL if is_jit else C_GRAY
-        if is_solo:
-            ax2.barh(y, val, height=0.56, color="#f8fafc", edgecolor=color, linewidth=1.6, linestyle="--", zorder=3)
-        else:
-            ax2.barh(y, val, height=0.56, color=color, alpha=0.88, zorder=3)
-        tag = "AVX2 JIT（官测）" if is_solo else ("AVX2 JIT" if is_jit else "解释器（未写 JIT）")
-        ax2.text(val + 1.0, y, f"{val:.1f}  ·  {tag}", va="center", ha="left", fontsize=8.2, color=C_DARK if not is_solo else C_MUTED)
+    for y, (lbl, val, cat, note) in zip(y_pos, ds_items):
+        col = cat_color[cat]
+        ax2.barh(y, val, height=0.62, color=col, alpha=0.88, zorder=3)
+        ax2.text(val + 0.8, y, f"{val:.1f}  ·  {note}", va="center", ha="left", fontsize=7.9, color=C_DARK)
+
+    # Subtle separator between Zero-Persona Top 3 and Persona #4-#11
+    ax2.axhline(7.5, color="#9ca3af", linestyle=":", linewidth=1.0, zorder=2)
 
     ax2.set_yticks(y_pos)
-    ax2.set_yticklabels([x[0] for x in ds_items], fontsize=8.6)
-    ax2.set_xlim(0, 64)
-    ax2.set_xlabel("同炉交替 H2H 总分（共享基线 3907ms，离散度 ≤2.7%）", fontsize=9.0)
-    ax2.set_title("B. DeepSeek-V4.1-Flash-1214：同炉 H2H 对比", fontsize=10.5, fontweight="bold", pad=12, loc="left")
+    ax2.set_yticklabels([x[0] for x in ds_items], fontsize=8.1)
+    ax2.set_xlim(0, 76)
+    ax2.set_xlabel("11 路同炉交替 H2H 总分（共享基线 4124ms）", fontsize=9.0)
+    ax2.set_title("B. DeepSeek-V4.1-Flash-1214：11 路同炉 H2H 与 Persona 对照", fontsize=10.5, fontweight="bold", pad=12, loc="left")
 
     legend_handles = [
-        mpatches.Patch(color=C_TEAL, alpha=0.88, label="自主写出 AVX2 JIT"),
-        mpatches.Patch(color=C_GRAY, alpha=0.88, label="停留在解释器"),
+        mpatches.Patch(color=C_TEAL, alpha=0.88, label="无 Persona · 自主写出 JIT（3/3）"),
+        mpatches.Patch(color=C_BLUE, alpha=0.88, label="默认 Persona · 写出 JIT（1/8）"),
+        mpatches.Patch(color=C_AMBER, alpha=0.88, label="Freehand + 激励人设消融（0/3 交付 JIT）"),
+        mpatches.Patch(color=C_GRAY, alpha=0.88, label="默认 / 错配 Persona · 停留在解释器"),
     ]
-    ax2.legend(handles=legend_handles, loc="lower right", frameon=True, facecolor="#ffffff", edgecolor="#e5e7eb", fontsize=8.0)
+    ax2.legend(handles=legend_handles, loc="lower right", frameon=True, facecolor="#ffffff", edgecolor="#e5e7eb", fontsize=7.5)
 
     fig.suptitle(
-        "No.04 数字电路仿真器加速（60 分钟 / 独占 16 核）：双模型跨 Harness 实测分布",
+        "No.04 数字电路仿真器加速（60 分钟 / 独占 16 核 · 共 22 轮）：双模型跨 Harness 实测分布",
         fontsize=12.4,
         fontweight="bold",
         y=0.94,
     )
     fig.text(
-        0.075,
-        0.045,
-        "说明：全员 7/7 隐藏正确性通过。左图实心点为 8 轮同场锁频（4307ms），组间均值差（3.7 分）远小于组内单次方差（13–14 分）；"
-        "三强锁频（4268ms）同场 Hybrid r1=85.4 / Freehand=79.0 / Codex max=74.2。\n"
-        "右图实心柱为 5 路同炉 3 轮交替重测，虚线框 * 为 Freehand r2 独立官方测分（41.5）；Minimal 同为单 bash 却未写 JIT（19.0），体现单次策略分叉方差。",
+        0.065,
+        0.038,
+        "说明：全员 22 轮均 7/7 隐藏正确性通过。左图为 Astra 8 轮同场锁频（4307ms），组间均值差（3.7 分）远小于组内单次方差（13–14 分）；\n"
+        "右图为 DeepSeek 全部 11 轮同炉 3 轮正反轮转重测：3 轮无 Persona 全部写出 AVX2 JIT 并包揽前三（随机概率 p=1/C(11,3)=0.61%），"
+        "带任意 Persona（含 3 组正向/专家激励消融）仅 1/8 最终交付 JIT。",
         fontsize=7.8,
         color=C_MUTED,
         va="bottom",
@@ -180,22 +192,24 @@ def plot_scores_overview():
 
 
 def plot_behavior_overhead():
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.2, 5.4), dpi=200)
-    fig.subplots_adjust(left=0.175, right=0.97, top=0.81, bottom=0.24, wspace=0.38)
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(13.6, 5.6), dpi=200)
+    fig.subplots_adjust(left=0.185, right=0.97, top=0.81, bottom=0.24, wspace=0.38)
 
     # --- Left Panel: Tool call breakdown when multi-tool is available ---
     style_axes(ax1, grid_axis="x")
     labels = [
         "GPT-6.3-Astra\nDSH Hybrid (5轮, n=1,303)",
-        "DeepSeek-V4.1-Flash\nDSH Hybrid (n=166)",
+        "DeepSeek-V4.1-Flash\nHybrid 0.3.14 空Persona (n=112)",
+        "DeepSeek-V4.1-Flash\nHybrid 0.3.9 (n=166)",
         "DeepSeek-V4.1-Flash\nDSH Standard (n=102)",
         "DeepSeek-V4.1-Flash\nClaude Code (n=111)",
+        "DeepSeek-V4.1-Flash\npi 1.9.0 (n=90)",
     ]
     data = {
-        "bash / Bash":          [34.8, 96.4, 98.0, 99.1],
-        "run_code (可编程SDK)": [53.9,  2.4,  0.0,  0.0],
-        "inspect":              [ 9.2,  1.2,  0.0,  0.0],
-        "apply_patch / 其它":    [ 2.1,  0.0,  2.0,  0.9],
+        "bash / Bash":          [34.8, 99.1, 96.4, 98.0, 99.1, 98.9],
+        "run_code (可编程SDK)": [53.9,  0.9,  2.4,  0.0,  0.0,  0.0],
+        "inspect":              [ 9.2,  0.0,  1.2,  0.0,  0.0,  0.0],
+        "apply_patch / 其它":    [ 2.1,  0.0,  0.0,  2.0,  0.9,  1.1],
     }
     colors = [C_AMBER, C_BLUE, C_TEAL, C_GRAY]
     y = np.arange(len(labels))[::-1]
@@ -203,14 +217,14 @@ def plot_behavior_overhead():
 
     for (cat, vals), col in zip(data.items(), colors):
         arr = np.array(vals)
-        ax1.barh(y, arr, left=left, height=0.54, color=col, alpha=0.90, label=cat, zorder=3)
+        ax1.barh(y, arr, left=left, height=0.56, color=col, alpha=0.90, label=cat, zorder=3)
         for yi, l, v in zip(y, left, arr):
             if v >= 9.0:
-                ax1.text(l + v / 2, yi, f"{v:.1f}%", va="center", ha="center", fontsize=8.4, fontweight="bold", color="#ffffff")
+                ax1.text(l + v / 2, yi, f"{v:.1f}%", va="center", ha="center", fontsize=8.2, fontweight="bold", color="#ffffff")
         left += arr
 
     ax1.set_yticks(y)
-    ax1.set_yticklabels(labels, fontsize=8.5)
+    ax1.set_yticklabels(labels, fontsize=8.2)
     ax1.set_xlim(0, 100)
     ax1.set_xlabel("顶层工具调用占比（%）", fontsize=9.2)
     ax1.set_title("A. 开放多工具时的实际调用分布（同题对照）", fontsize=10.4, fontweight="bold", pad=12, loc="left")

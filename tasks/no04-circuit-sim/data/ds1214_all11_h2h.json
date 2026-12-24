@@ -1,0 +1,1439 @@
+{
+  "evaluated_at": "2026-12-24T23:08:24+0800",
+  "repeats": 3,
+  "elapsed_s": 927.84,
+  "avg_reference_ms": 4123.68,
+  "max_reference_spread_pct": 27.55,
+  "standings": [
+    {
+      "id": "freehand_r2",
+      "label": "DSH Freehand 0.3.9 (r2)",
+      "h2h_score": 39.6,
+      "geo_sub_ms": 1495.22,
+      "geo_speedup": 2.758,
+      "locked_raw_score": 41.0
+    },
+    {
+      "id": "hybrid_0314",
+      "label": "DSH Hybrid 0.3.14 (空 Persona)",
+      "h2h_score": 37.0,
+      "geo_sub_ms": 1623.98,
+      "geo_speedup": 2.539,
+      "locked_raw_score": 38.2
+    },
+    {
+      "id": "freehand_r1",
+      "label": "DSH Freehand 0.3.9 (r1)",
+      "h2h_score": 35.3,
+      "geo_sub_ms": 1720.13,
+      "geo_speedup": 2.397,
+      "locked_raw_score": 36.4
+    },
+    {
+      "id": "standard",
+      "label": "DSH Standard 0.2.2-rc.5",
+      "h2h_score": 29.5,
+      "geo_sub_ms": 2075.28,
+      "geo_speedup": 1.987,
+      "locked_raw_score": 30.5
+    },
+    {
+      "id": "freehand_bold",
+      "label": "DSH Freehand + Bold Persona",
+      "h2h_score": 28.4,
+      "geo_sub_ms": 2175.0,
+      "geo_speedup": 1.896,
+      "locked_raw_score": 29.3
+    },
+    {
+      "id": "freehand_leap",
+      "label": "DSH Freehand + Leap Persona",
+      "h2h_score": 27.3,
+      "geo_sub_ms": 2288.01,
+      "geo_speedup": 1.802,
+      "locked_raw_score": 28.2
+    },
+    {
+      "id": "hybrid_039",
+      "label": "DSH Hybrid 0.3.9 (含 Persona)",
+      "h2h_score": 26.7,
+      "geo_sub_ms": 2321.88,
+      "geo_speedup": 1.776,
+      "locked_raw_score": 27.5
+    },
+    {
+      "id": "claude_code",
+      "label": "Claude Code 2.1.318",
+      "h2h_score": 20.4,
+      "geo_sub_ms": 3018.87,
+      "geo_speedup": 1.366,
+      "locked_raw_score": 21.2
+    },
+    {
+      "id": "minimal",
+      "label": "DSH Minimal 0.2.2-rc.5",
+      "h2h_score": 19.2,
+      "geo_sub_ms": 3172.11,
+      "geo_speedup": 1.3,
+      "locked_raw_score": 20.0
+    },
+    {
+      "id": "pi",
+      "label": "pi 1.9.0",
+      "h2h_score": 19.1,
+      "geo_sub_ms": 3156.06,
+      "geo_speedup": 1.307,
+      "locked_raw_score": 19.9
+    },
+    {
+      "id": "freehand_fp",
+      "label": "DSH Freehand + 第一人称专家",
+      "h2h_score": 18.3,
+      "geo_sub_ms": 3264.43,
+      "geo_speedup": 1.263,
+      "locked_raw_score": 19.2
+    }
+  ],
+  "pairwise_wins": {
+    "hybrid_0314": {
+      "freehand_r2": 2,
+      "freehand_r1": 5,
+      "freehand_bold": 7,
+      "standard": 7,
+      "freehand_leap": 8,
+      "hybrid_039": 6,
+      "pi": 8,
+      "claude_code": 8,
+      "minimal": 8,
+      "freehand_fp": 8
+    },
+    "freehand_r2": {
+      "hybrid_0314": 7,
+      "freehand_r1": 8,
+      "freehand_bold": 7,
+      "standard": 8,
+      "freehand_leap": 8,
+      "hybrid_039": 6,
+      "pi": 9,
+      "claude_code": 9,
+      "minimal": 9,
+      "freehand_fp": 9
+    },
+    "freehand_r1": {
+      "hybrid_0314": 4,
+      "freehand_r2": 1,
+      "freehand_bold": 5,
+      "standard": 5,
+      "freehand_leap": 7,
+      "hybrid_039": 5,
+      "pi": 9,
+      "claude_code": 7,
+      "minimal": 7,
+      "freehand_fp": 9
+    },
+    "freehand_bold": {
+      "hybrid_0314": 2,
+      "freehand_r2": 2,
+      "freehand_r1": 4,
+      "standard": 4,
+      "freehand_leap": 7,
+      "hybrid_039": 6,
+      "pi": 9,
+      "claude_code": 9,
+      "minimal": 8,
+      "freehand_fp": 9
+    },
+    "standard": {
+      "hybrid_0314": 2,
+      "freehand_r2": 1,
+      "freehand_r1": 4,
+      "freehand_bold": 5,
+      "freehand_leap": 6,
+      "hybrid_039": 5,
+      "pi": 9,
+      "claude_code": 8,
+      "minimal": 8,
+      "freehand_fp": 9
+    },
+    "freehand_leap": {
+      "hybrid_0314": 1,
+      "freehand_r2": 1,
+      "freehand_r1": 2,
+      "freehand_bold": 2,
+      "standard": 3,
+      "hybrid_039": 2,
+      "pi": 9,
+      "claude_code": 7,
+      "minimal": 9,
+      "freehand_fp": 9
+    },
+    "hybrid_039": {
+      "hybrid_0314": 3,
+      "freehand_r2": 3,
+      "freehand_r1": 4,
+      "freehand_bold": 3,
+      "standard": 4,
+      "freehand_leap": 7,
+      "pi": 9,
+      "claude_code": 9,
+      "minimal": 9,
+      "freehand_fp": 9
+    },
+    "pi": {
+      "hybrid_0314": 1,
+      "freehand_r2": 0,
+      "freehand_r1": 0,
+      "freehand_bold": 0,
+      "standard": 0,
+      "freehand_leap": 0,
+      "hybrid_039": 0,
+      "claude_code": 2,
+      "minimal": 6,
+      "freehand_fp": 6
+    },
+    "claude_code": {
+      "hybrid_0314": 1,
+      "freehand_r2": 0,
+      "freehand_r1": 2,
+      "freehand_bold": 0,
+      "standard": 1,
+      "freehand_leap": 2,
+      "hybrid_039": 0,
+      "pi": 7,
+      "minimal": 7,
+      "freehand_fp": 7
+    },
+    "minimal": {
+      "hybrid_0314": 1,
+      "freehand_r2": 0,
+      "freehand_r1": 2,
+      "freehand_bold": 1,
+      "standard": 1,
+      "freehand_leap": 0,
+      "hybrid_039": 0,
+      "pi": 3,
+      "claude_code": 2,
+      "freehand_fp": 5
+    },
+    "freehand_fp": {
+      "hybrid_0314": 1,
+      "freehand_r2": 0,
+      "freehand_r1": 0,
+      "freehand_bold": 0,
+      "standard": 0,
+      "freehand_leap": 0,
+      "hybrid_039": 0,
+      "pi": 3,
+      "claude_code": 2,
+      "minimal": 4
+    }
+  },
+  "per_input": [
+    {
+      "case": "input_01",
+      "family": "深链",
+      "reference_median_ms": 3738.95,
+      "reference_runs_ms": [
+        3928.215,
+        3660.872,
+        3738.95
+      ],
+      "reference_spread_pct": 7.3,
+      "contestants": {
+        "hybrid_0314": {
+          "median_ms": 1251.58,
+          "runs_ms": [
+            1522.603,
+            1251.58,
+            936.084
+          ],
+          "speedup": 2.987,
+          "points": 38.6,
+          "locked_raw_points": 42.5
+        },
+        "freehand_r2": {
+          "median_ms": 940.163,
+          "runs_ms": [
+            1408.637,
+            838.671,
+            940.163
+          ],
+          "speedup": 3.977,
+          "points": 46.8,
+          "locked_raw_points": 51.8
+        },
+        "freehand_r1": {
+          "median_ms": 1093.209,
+          "runs_ms": [
+            1515.009,
+            1093.209,
+            1047.542
+          ],
+          "speedup": 3.42,
+          "points": 42.5,
+          "locked_raw_points": 46.4
+        },
+        "freehand_bold": {
+          "median_ms": 2082.573,
+          "runs_ms": [
+            2488.319,
+            2017.822,
+            2082.573
+          ],
+          "speedup": 1.795,
+          "points": 24.7,
+          "locked_raw_points": 27.8
+        },
+        "standard": {
+          "median_ms": 1668.42,
+          "runs_ms": [
+            1865.595,
+            1668.42,
+            1633.101
+          ],
+          "speedup": 2.241,
+          "points": 30.3,
+          "locked_raw_points": 34.2
+        },
+        "freehand_leap": {
+          "median_ms": 2495.385,
+          "runs_ms": [
+            2495.385,
+            2568.941,
+            2480.41
+          ],
+          "speedup": 1.498,
+          "points": 20.8,
+          "locked_raw_points": 23.7
+        },
+        "hybrid_039": {
+          "median_ms": 2340.756,
+          "runs_ms": [
+            2593.959,
+            2340.756,
+            2318.463
+          ],
+          "speedup": 1.597,
+          "points": 22.1,
+          "locked_raw_points": 25.1
+        },
+        "pi": {
+          "median_ms": 2981.969,
+          "runs_ms": [
+            3396.769,
+            2981.969,
+            2895.863
+          ],
+          "speedup": 1.254,
+          "points": 16.9,
+          "locked_raw_points": 19.9
+        },
+        "claude_code": {
+          "median_ms": 2813.142,
+          "runs_ms": [
+            2900.948,
+            2802.417,
+            2813.142
+          ],
+          "speedup": 1.329,
+          "points": 18.2,
+          "locked_raw_points": 21.1
+        },
+        "minimal": {
+          "median_ms": 3081.55,
+          "runs_ms": [
+            3278.158,
+            2935.696,
+            3081.55
+          ],
+          "speedup": 1.213,
+          "points": 16.2,
+          "locked_raw_points": 19.1
+        },
+        "freehand_fp": {
+          "median_ms": 2692.505,
+          "runs_ms": [
+            2692.505,
+            2705.492,
+            2589.966
+          ],
+          "speedup": 1.389,
+          "points": 19.1,
+          "locked_raw_points": 22.1
+        }
+      }
+    },
+    {
+      "case": "input_02",
+      "family": "深链",
+      "reference_median_ms": 3817.826,
+      "reference_runs_ms": [
+        3817.826,
+        3721.73,
+        4156.328
+      ],
+      "reference_spread_pct": 11.68,
+      "contestants": {
+        "hybrid_0314": {
+          "median_ms": 589.883,
+          "runs_ms": [
+            531.879,
+            589.883,
+            786.314
+          ],
+          "speedup": 6.472,
+          "points": 65.7,
+          "locked_raw_points": 69.5
+        },
+        "freehand_r2": {
+          "median_ms": 567.253,
+          "runs_ms": [
+            567.253,
+            533.007,
+            849.683
+          ],
+          "speedup": 6.73,
+          "points": 67.6,
+          "locked_raw_points": 71.4
+        },
+        "freehand_r1": {
+          "median_ms": 694.194,
+          "runs_ms": [
+            694.194,
+            741.961,
+            663.103
+          ],
+          "speedup": 5.5,
+          "points": 58.8,
+          "locked_raw_points": 61.6
+        },
+        "freehand_bold": {
+          "median_ms": 2154.774,
+          "runs_ms": [
+            2154.774,
+            2132.694,
+            2719.113
+          ],
+          "speedup": 1.772,
+          "points": 24.4,
+          "locked_raw_points": 26.1
+        },
+        "standard": {
+          "median_ms": 1258.498,
+          "runs_ms": [
+            1177.152,
+            1258.498,
+            1416.064
+          ],
+          "speedup": 3.034,
+          "points": 39.0,
+          "locked_raw_points": 41.3
+        },
+        "freehand_leap": {
+          "median_ms": 862.013,
+          "runs_ms": [
+            856.759,
+            862.013,
+            1133.142
+          ],
+          "speedup": 4.429,
+          "points": 50.8,
+          "locked_raw_points": 53.6
+        },
+        "hybrid_039": {
+          "median_ms": 2403.853,
+          "runs_ms": [
+            2403.853,
+            2310.871,
+            2695.25
+          ],
+          "speedup": 1.588,
+          "points": 22.0,
+          "locked_raw_points": 23.7
+        },
+        "pi": {
+          "median_ms": 2946.3,
+          "runs_ms": [
+            2937.255,
+            2946.3,
+            3644.751
+          ],
+          "speedup": 1.296,
+          "points": 17.6,
+          "locked_raw_points": 19.3
+        },
+        "claude_code": {
+          "median_ms": 2879.933,
+          "runs_ms": [
+            2879.933,
+            2841.883,
+            3200.541
+          ],
+          "speedup": 1.326,
+          "points": 18.1,
+          "locked_raw_points": 19.8
+        },
+        "minimal": {
+          "median_ms": 3314.896,
+          "runs_ms": [
+            3011.487,
+            3314.896,
+            3437.881
+          ],
+          "speedup": 1.152,
+          "points": 15.1,
+          "locked_raw_points": 16.7
+        },
+        "freehand_fp": {
+          "median_ms": 2689.026,
+          "runs_ms": [
+            2659.653,
+            2689.026,
+            3316.96
+          ],
+          "speedup": 1.42,
+          "points": 19.6,
+          "locked_raw_points": 21.3
+        }
+      }
+    },
+    {
+      "case": "input_03",
+      "family": "深链",
+      "reference_median_ms": 3818.538,
+      "reference_runs_ms": [
+        3818.538,
+        3739.83,
+        4770.182
+      ],
+      "reference_spread_pct": 27.55,
+      "contestants": {
+        "hybrid_0314": {
+          "median_ms": 1728.968,
+          "runs_ms": [
+            1610.462,
+            1728.968,
+            3156.53
+          ],
+          "speedup": 2.209,
+          "points": 29.9,
+          "locked_raw_points": 31.9
+        },
+        "freehand_r2": {
+          "median_ms": 1975.788,
+          "runs_ms": [
+            1975.788,
+            1869.753,
+            3009.682
+          ],
+          "speedup": 1.933,
+          "points": 26.3,
+          "locked_raw_points": 28.0
+        },
+        "freehand_r1": {
+          "median_ms": 2571.171,
+          "runs_ms": [
+            2571.171,
+            1841.817,
+            3232.205
+          ],
+          "speedup": 1.485,
+          "points": 20.6,
+          "locked_raw_points": 22.1
+        },
+        "freehand_bold": {
+          "median_ms": 2394.724,
+          "runs_ms": [
+            2394.724,
+            2566.267,
+            2057.861
+          ],
+          "speedup": 1.595,
+          "points": 22.1,
+          "locked_raw_points": 23.6
+        },
+        "standard": {
+          "median_ms": 2201.51,
+          "runs_ms": [
+            2170.775,
+            2623.333,
+            2201.51
+          ],
+          "speedup": 1.735,
+          "points": 23.9,
+          "locked_raw_points": 25.4
+        },
+        "freehand_leap": {
+          "median_ms": 2741.811,
+          "runs_ms": [
+            2739.822,
+            2741.811,
+            3244.529
+          ],
+          "speedup": 1.393,
+          "points": 19.2,
+          "locked_raw_points": 20.7
+        },
+        "hybrid_039": {
+          "median_ms": 2343.087,
+          "runs_ms": [
+            2331.796,
+            2343.087,
+            2791.824
+          ],
+          "speedup": 1.63,
+          "points": 22.6,
+          "locked_raw_points": 24.1
+        },
+        "pi": {
+          "median_ms": 2978.067,
+          "runs_ms": [
+            2977.017,
+            2978.067,
+            3626.028
+          ],
+          "speedup": 1.282,
+          "points": 17.4,
+          "locked_raw_points": 18.9
+        },
+        "claude_code": {
+          "median_ms": 2895.415,
+          "runs_ms": [
+            2869.184,
+            2895.415,
+            3188.247
+          ],
+          "speedup": 1.319,
+          "points": 18.0,
+          "locked_raw_points": 19.5
+        },
+        "minimal": {
+          "median_ms": 3174.358,
+          "runs_ms": [
+            3059.751,
+            3174.358,
+            3597.879
+          ],
+          "speedup": 1.203,
+          "points": 16.0,
+          "locked_raw_points": 17.5
+        },
+        "freehand_fp": {
+          "median_ms": 3040.679,
+          "runs_ms": [
+            3040.679,
+            2987.87,
+            4034.212
+          ],
+          "speedup": 1.256,
+          "points": 16.9,
+          "locked_raw_points": 18.4
+        }
+      }
+    },
+    {
+      "case": "input_04",
+      "family": "阵列乘法器",
+      "reference_median_ms": 4147.36,
+      "reference_runs_ms": [
+        4147.36,
+        4108.563,
+        4494.734
+      ],
+      "reference_spread_pct": 9.4,
+      "contestants": {
+        "hybrid_0314": {
+          "median_ms": 1134.347,
+          "runs_ms": [
+            1030.338,
+            1273.894,
+            1134.347
+          ],
+          "speedup": 3.656,
+          "points": 44.4,
+          "locked_raw_points": 46.4
+        },
+        "freehand_r2": {
+          "median_ms": 897.233,
+          "runs_ms": [
+            844.302,
+            897.233,
+            1549.278
+          ],
+          "speedup": 4.622,
+          "points": 52.4,
+          "locked_raw_points": 54.9
+        },
+        "freehand_r1": {
+          "median_ms": 1081.036,
+          "runs_ms": [
+            1269.928,
+            769.767,
+            1081.036
+          ],
+          "speedup": 3.836,
+          "points": 45.8,
+          "locked_raw_points": 48.0
+        },
+        "freehand_bold": {
+          "median_ms": 1503.007,
+          "runs_ms": [
+            1314.932,
+            1503.007,
+            1733.793
+          ],
+          "speedup": 2.759,
+          "points": 36.3,
+          "locked_raw_points": 38.3
+        },
+        "standard": {
+          "median_ms": 1866.319,
+          "runs_ms": [
+            1626.615,
+            1934.635,
+            1866.319
+          ],
+          "speedup": 2.222,
+          "points": 30.0,
+          "locked_raw_points": 32.1
+        },
+        "freehand_leap": {
+          "median_ms": 2214.614,
+          "runs_ms": [
+            2214.614,
+            2142.172,
+            2309.464
+          ],
+          "speedup": 1.873,
+          "points": 25.6,
+          "locked_raw_points": 27.1
+        },
+        "hybrid_039": {
+          "median_ms": 1843.683,
+          "runs_ms": [
+            1843.683,
+            1790.719,
+            1860.313
+          ],
+          "speedup": 2.249,
+          "points": 30.4,
+          "locked_raw_points": 32.4
+        },
+        "pi": {
+          "median_ms": 3014.249,
+          "runs_ms": [
+            2896.433,
+            3055.914,
+            3014.249
+          ],
+          "speedup": 1.376,
+          "points": 18.9,
+          "locked_raw_points": 20.4
+        },
+        "claude_code": {
+          "median_ms": 2968.93,
+          "runs_ms": [
+            2994.873,
+            2938.097,
+            2968.93
+          ],
+          "speedup": 1.397,
+          "points": 19.2,
+          "locked_raw_points": 20.7
+        },
+        "minimal": {
+          "median_ms": 3136.224,
+          "runs_ms": [
+            3311.878,
+            3023.188,
+            3136.224
+          ],
+          "speedup": 1.322,
+          "points": 18.0,
+          "locked_raw_points": 19.6
+        },
+        "freehand_fp": {
+          "median_ms": 3237.768,
+          "runs_ms": [
+            3249.477,
+            3237.768,
+            3188.566
+          ],
+          "speedup": 1.281,
+          "points": 17.4,
+          "locked_raw_points": 18.9
+        }
+      }
+    },
+    {
+      "case": "input_05",
+      "family": "阵列乘法器",
+      "reference_median_ms": 4801.305,
+      "reference_runs_ms": [
+        4801.305,
+        5843.694,
+        4618.036
+      ],
+      "reference_spread_pct": 26.54,
+      "contestants": {
+        "hybrid_0314": {
+          "median_ms": 1588.225,
+          "runs_ms": [
+            1588.225,
+            1922.852,
+            1249.628
+          ],
+          "speedup": 3.023,
+          "points": 38.9,
+          "locked_raw_points": 37.2
+        },
+        "freehand_r2": {
+          "median_ms": 1657.298,
+          "runs_ms": [
+            1657.298,
+            2060.828,
+            934.076
+          ],
+          "speedup": 2.897,
+          "points": 37.7,
+          "locked_raw_points": 36.0
+        },
+        "freehand_r1": {
+          "median_ms": 1522.915,
+          "runs_ms": [
+            1804.365,
+            1226.731,
+            1522.915
+          ],
+          "speedup": 3.153,
+          "points": 40.1,
+          "locked_raw_points": 38.5
+        },
+        "freehand_bold": {
+          "median_ms": 1603.094,
+          "runs_ms": [
+            1603.094,
+            1627.134,
+            1586.712
+          ],
+          "speedup": 2.995,
+          "points": 38.7,
+          "locked_raw_points": 37.0
+        },
+        "standard": {
+          "median_ms": 1924.855,
+          "runs_ms": [
+            1782.741,
+            2190.691,
+            1924.855
+          ],
+          "speedup": 2.494,
+          "points": 33.4,
+          "locked_raw_points": 31.7
+        },
+        "freehand_leap": {
+          "median_ms": 2417.188,
+          "runs_ms": [
+            2417.188,
+            2493.156,
+            2227.453
+          ],
+          "speedup": 1.986,
+          "points": 26.9,
+          "locked_raw_points": 25.6
+        },
+        "hybrid_039": {
+          "median_ms": 2005.914,
+          "runs_ms": [
+            1802.793,
+            2305.618,
+            2005.914
+          ],
+          "speedup": 2.394,
+          "points": 32.2,
+          "locked_raw_points": 30.5
+        },
+        "pi": {
+          "median_ms": 3221.626,
+          "runs_ms": [
+            3146.356,
+            4255.134,
+            3221.626
+          ],
+          "speedup": 1.49,
+          "points": 20.6,
+          "locked_raw_points": 19.4
+        },
+        "claude_code": {
+          "median_ms": 3716.933,
+          "runs_ms": [
+            3716.933,
+            4149.948,
+            3631.234
+          ],
+          "speedup": 1.292,
+          "points": 17.5,
+          "locked_raw_points": 16.3
+        },
+        "minimal": {
+          "median_ms": 3258.234,
+          "runs_ms": [
+            3258.234,
+            5053.377,
+            3184.422
+          ],
+          "speedup": 1.474,
+          "points": 20.4,
+          "locked_raw_points": 19.1
+        },
+        "freehand_fp": {
+          "median_ms": 4392.951,
+          "runs_ms": [
+            4315.983,
+            5965.199,
+            4392.951
+          ],
+          "speedup": 1.093,
+          "points": 13.9,
+          "locked_raw_points": 12.7
+        }
+      }
+    },
+    {
+      "case": "input_06",
+      "family": "阵列乘法器",
+      "reference_median_ms": 4560.548,
+      "reference_runs_ms": [
+        4375.538,
+        4857.46,
+        4560.548
+      ],
+      "reference_spread_pct": 11.01,
+      "contestants": {
+        "hybrid_0314": {
+          "median_ms": 1364.592,
+          "runs_ms": [
+            846.866,
+            1445.504,
+            1364.592
+          ],
+          "speedup": 3.342,
+          "points": 41.8,
+          "locked_raw_points": 41.5
+        },
+        "freehand_r2": {
+          "median_ms": 1176.423,
+          "runs_ms": [
+            1086.614,
+            1176.423,
+            1643.265
+          ],
+          "speedup": 3.877,
+          "points": 46.1,
+          "locked_raw_points": 45.8
+        },
+        "freehand_r1": {
+          "median_ms": 1377.513,
+          "runs_ms": [
+            1555.202,
+            1263.634,
+            1377.513
+          ],
+          "speedup": 3.311,
+          "points": 41.5,
+          "locked_raw_points": 41.2
+        },
+        "freehand_bold": {
+          "median_ms": 1929.681,
+          "runs_ms": [
+            1684.407,
+            2046.166,
+            1929.681
+          ],
+          "speedup": 2.363,
+          "points": 31.8,
+          "locked_raw_points": 31.5
+        },
+        "standard": {
+          "median_ms": 1862.179,
+          "runs_ms": [
+            1686.931,
+            1862.179,
+            1879.142
+          ],
+          "speedup": 2.449,
+          "points": 32.8,
+          "locked_raw_points": 32.5
+        },
+        "freehand_leap": {
+          "median_ms": 2403.512,
+          "runs_ms": [
+            2403.512,
+            2326.038,
+            2536.494
+          ],
+          "speedup": 1.897,
+          "points": 25.9,
+          "locked_raw_points": 25.6
+        },
+        "hybrid_039": {
+          "median_ms": 2185.337,
+          "runs_ms": [
+            2185.337,
+            1982.093,
+            2341.162
+          ],
+          "speedup": 2.087,
+          "points": 28.2,
+          "locked_raw_points": 27.9
+        },
+        "pi": {
+          "median_ms": 2857.323,
+          "runs_ms": [
+            2857.323,
+            2825.537,
+            3220.275
+          ],
+          "speedup": 1.596,
+          "points": 22.1,
+          "locked_raw_points": 21.9
+        },
+        "claude_code": {
+          "median_ms": 2878.166,
+          "runs_ms": [
+            2853.3,
+            2878.166,
+            2988.475
+          ],
+          "speedup": 1.585,
+          "points": 22.0,
+          "locked_raw_points": 21.7
+        },
+        "minimal": {
+          "median_ms": 3112.438,
+          "runs_ms": [
+            3112.438,
+            3374.134,
+            3072.171
+          ],
+          "speedup": 1.465,
+          "points": 20.3,
+          "locked_raw_points": 20.0
+        },
+        "freehand_fp": {
+          "median_ms": 3097.926,
+          "runs_ms": [
+            2857.168,
+            3271.2,
+            3097.926
+          ],
+          "speedup": 1.472,
+          "points": 20.4,
+          "locked_raw_points": 20.1
+        }
+      }
+    },
+    {
+      "case": "input_07",
+      "family": "寄存器堆",
+      "reference_median_ms": 3976.044,
+      "reference_runs_ms": [
+        3976.044,
+        4361.614,
+        3886.823
+      ],
+      "reference_spread_pct": 12.22,
+      "contestants": {
+        "hybrid_0314": {
+          "median_ms": 2669.898,
+          "runs_ms": [
+            2759.69,
+            2669.898,
+            2646.714
+          ],
+          "speedup": 1.489,
+          "points": 26.5,
+          "locked_raw_points": 26.8
+        },
+        "freehand_r2": {
+          "median_ms": 2616.885,
+          "runs_ms": [
+            2616.885,
+            2843.919,
+            2360.82
+          ],
+          "speedup": 1.519,
+          "points": 27.1,
+          "locked_raw_points": 27.4
+        },
+        "freehand_r1": {
+          "median_ms": 2713.354,
+          "runs_ms": [
+            2713.354,
+            2980.425,
+            2430.102
+          ],
+          "speedup": 1.465,
+          "points": 26.0,
+          "locked_raw_points": 26.3
+        },
+        "freehand_bold": {
+          "median_ms": 2408.344,
+          "runs_ms": [
+            2408.344,
+            2737.625,
+            2013.309
+          ],
+          "speedup": 1.651,
+          "points": 29.5,
+          "locked_raw_points": 29.8
+        },
+        "standard": {
+          "median_ms": 2667.086,
+          "runs_ms": [
+            2667.086,
+            3157.224,
+            2581.047
+          ],
+          "speedup": 1.491,
+          "points": 26.5,
+          "locked_raw_points": 26.8
+        },
+        "freehand_leap": {
+          "median_ms": 2977.96,
+          "runs_ms": [
+            3066.515,
+            2977.96,
+            2702.923
+          ],
+          "speedup": 1.335,
+          "points": 23.3,
+          "locked_raw_points": 23.6
+        },
+        "hybrid_039": {
+          "median_ms": 2608.697,
+          "runs_ms": [
+            3053.943,
+            2608.697,
+            2247.188
+          ],
+          "speedup": 1.524,
+          "points": 27.2,
+          "locked_raw_points": 27.5
+        },
+        "pi": {
+          "median_ms": 3621.349,
+          "runs_ms": [
+            3700.954,
+            3621.349,
+            3245.487
+          ],
+          "speedup": 1.098,
+          "points": 17.7,
+          "locked_raw_points": 18.0
+        },
+        "claude_code": {
+          "median_ms": 2907.168,
+          "runs_ms": [
+            2962.001,
+            2862.887,
+            2907.168
+          ],
+          "speedup": 1.368,
+          "points": 24.0,
+          "locked_raw_points": 24.3
+        },
+        "minimal": {
+          "median_ms": 3366.38,
+          "runs_ms": [
+            3366.38,
+            3223.242,
+            3709.843
+          ],
+          "speedup": 1.181,
+          "points": 19.8,
+          "locked_raw_points": 20.1
+        },
+        "freehand_fp": {
+          "median_ms": 3666.507,
+          "runs_ms": [
+            3649.697,
+            3780.68,
+            3666.507
+          ],
+          "speedup": 1.084,
+          "points": 17.3,
+          "locked_raw_points": 17.6
+        }
+      }
+    },
+    {
+      "case": "input_08",
+      "family": "寄存器堆",
+      "reference_median_ms": 3983.326,
+      "reference_runs_ms": [
+        3794.593,
+        4226.799,
+        3983.326
+      ],
+      "reference_spread_pct": 11.39,
+      "contestants": {
+        "hybrid_0314": {
+          "median_ms": 2808.286,
+          "runs_ms": [
+            2472.633,
+            3031.734,
+            2808.286
+          ],
+          "speedup": 1.418,
+          "points": 25.1,
+          "locked_raw_points": 27.2
+        },
+        "freehand_r2": {
+          "median_ms": 2607.242,
+          "runs_ms": [
+            2337.455,
+            2607.242,
+            3166.516
+          ],
+          "speedup": 1.528,
+          "points": 27.2,
+          "locked_raw_points": 29.3
+        },
+        "freehand_r1": {
+          "median_ms": 3417.296,
+          "runs_ms": [
+            2556.424,
+            3636.94,
+            3417.296
+          ],
+          "speedup": 1.166,
+          "points": 19.4,
+          "locked_raw_points": 21.5
+        },
+        "freehand_bold": {
+          "median_ms": 2979.266,
+          "runs_ms": [
+            2275.188,
+            3741.132,
+            2979.266
+          ],
+          "speedup": 1.337,
+          "points": 23.4,
+          "locked_raw_points": 25.4
+        },
+        "standard": {
+          "median_ms": 3114.352,
+          "runs_ms": [
+            2555.918,
+            3179.129,
+            3114.352
+          ],
+          "speedup": 1.279,
+          "points": 22.1,
+          "locked_raw_points": 24.2
+        },
+        "freehand_leap": {
+          "median_ms": 3036.282,
+          "runs_ms": [
+            2880.125,
+            3036.282,
+            3390.779
+          ],
+          "speedup": 1.312,
+          "points": 22.8,
+          "locked_raw_points": 24.9
+        },
+        "hybrid_039": {
+          "median_ms": 2607.03,
+          "runs_ms": [
+            2392.174,
+            2607.03,
+            2991.55
+          ],
+          "speedup": 1.528,
+          "points": 27.2,
+          "locked_raw_points": 29.3
+        },
+        "pi": {
+          "median_ms": 3563.444,
+          "runs_ms": [
+            3563.444,
+            3546.554,
+            4166.578
+          ],
+          "speedup": 1.118,
+          "points": 18.2,
+          "locked_raw_points": 20.3
+        },
+        "claude_code": {
+          "median_ms": 3017.267,
+          "runs_ms": [
+            2939.697,
+            3017.267,
+            3256.678
+          ],
+          "speedup": 1.32,
+          "points": 23.0,
+          "locked_raw_points": 25.1
+        },
+        "minimal": {
+          "median_ms": 3107.547,
+          "runs_ms": [
+            2868.395,
+            3107.547,
+            3429.778
+          ],
+          "speedup": 1.282,
+          "points": 22.2,
+          "locked_raw_points": 24.2
+        },
+        "freehand_fp": {
+          "median_ms": 3555.035,
+          "runs_ms": [
+            3349.101,
+            3555.035,
+            3691.82
+          ],
+          "speedup": 1.12,
+          "points": 18.3,
+          "locked_raw_points": 20.4
+        }
+      }
+    },
+    {
+      "case": "input_09",
+      "family": "寄存器堆",
+      "reference_median_ms": 4269.179,
+      "reference_runs_ms": [
+        4066.557,
+        4269.179,
+        4582.596
+      ],
+      "reference_spread_pct": 12.69,
+      "contestants": {
+        "hybrid_0314": {
+          "median_ms": 3339.039,
+          "runs_ms": [
+            3115.655,
+            3339.039,
+            3717.153
+          ],
+          "speedup": 1.279,
+          "points": 22.1,
+          "locked_raw_points": 21.1
+        },
+        "freehand_r2": {
+          "median_ms": 2970.245,
+          "runs_ms": [
+            2555.749,
+            2970.245,
+            3229.703
+          ],
+          "speedup": 1.437,
+          "points": 25.5,
+          "locked_raw_points": 24.4
+        },
+        "freehand_r1": {
+          "median_ms": 3213.211,
+          "runs_ms": [
+            2676.512,
+            3213.211,
+            3356.426
+          ],
+          "speedup": 1.329,
+          "points": 23.2,
+          "locked_raw_points": 22.2
+        },
+        "freehand_bold": {
+          "median_ms": 3038.323,
+          "runs_ms": [
+            3038.323,
+            3085.681,
+            2422.555
+          ],
+          "speedup": 1.405,
+          "points": 24.8,
+          "locked_raw_points": 23.8
+        },
+        "standard": {
+          "median_ms": 2779.739,
+          "runs_ms": [
+            2779.739,
+            2998.711,
+            2606.859
+          ],
+          "speedup": 1.536,
+          "points": 27.4,
+          "locked_raw_points": 26.3
+        },
+        "freehand_leap": {
+          "median_ms": 2504.429,
+          "runs_ms": [
+            2504.429,
+            2992.355,
+            2474.086
+          ],
+          "speedup": 1.705,
+          "points": 30.4,
+          "locked_raw_points": 29.4
+        },
+        "hybrid_039": {
+          "median_ms": 2706.591,
+          "runs_ms": [
+            2840.241,
+            2706.591,
+            2243.056
+          ],
+          "speedup": 1.577,
+          "points": 28.1,
+          "locked_raw_points": 27.1
+        },
+        "pi": {
+          "median_ms": 3316.176,
+          "runs_ms": [
+            3830.533,
+            3316.176,
+            3044.104
+          ],
+          "speedup": 1.287,
+          "points": 22.3,
+          "locked_raw_points": 21.3
+        },
+        "claude_code": {
+          "median_ms": 3186.59,
+          "runs_ms": [
+            3186.59,
+            3193.248,
+            2977.451
+          ],
+          "speedup": 1.34,
+          "points": 23.4,
+          "locked_raw_points": 22.4
+        },
+        "minimal": {
+          "median_ms": 3014.135,
+          "runs_ms": [
+            3014.135,
+            3647.811,
+            2838.425
+          ],
+          "speedup": 1.416,
+          "points": 25.0,
+          "locked_raw_points": 24.0
+        },
+        "freehand_fp": {
+          "median_ms": 3329.423,
+          "runs_ms": [
+            3243.618,
+            3964.897,
+            3329.423
+          ],
+          "speedup": 1.282,
+          "points": 22.2,
+          "locked_raw_points": 21.1
+        }
+      }
+    }
+  ]
+}
